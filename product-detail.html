@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="detailPageTitle">Product Detail | Universal Stationary</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="product-detail-page">
+    
+    <header class="main-header">
+        <nav class="navbar container">
+            <div class="logo"><a href="index(1).html">Universal Stationary</a></div>
+            <ul class="nav-links">
+                <li><a href="index(1).html#home">Home</a></li>
+                <li><a href="index(1).html#featured">Featured</a></li>
+                <li><a href="index(1).html#products">Products</a></li>
+                <li><a href="index(1).html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="wishlist.html"><i class="far fa-heart"></i></a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button class="menu-toggle" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="product-detail-container">
+            <div class="product-gallery">
+                <div class="main-image-box">
+                    <img id="detailProductImage" src="https://via.placeholder.com/500x500/004085/FFFFFF?text=Product+Image" alt="Product Image">
+                </div>
+                <div class="product-thumbnails">
+                    <img src="https://via.placeholder.com/80x80/004085/FFFFFF?text=View+1" alt="Thumbnail 1" onclick="changeMainImage(this.src)">
+                    <img src="https://via.placeholder.com/80x80/FFC107/333333?text=View+2" alt="Thumbnail 2" onclick="changeMainImage(this.src)">
+                    <img src="https://via.placeholder.com/80x80/333333/FFFFFF?text=View+3" alt="Thumbnail 3" onclick="changeMainImage(this.src)">
+                </div>
+            </div>
+
+            <div class="product-info-details">
+                <h1 id="detailProductName">Product Name Loading...</h1>
+                <div class="info-rating" id="detailProductRating"></div>
+                <p id="detailProductPrice">$0.00</p>
+                <p id="detailProductShortDescription">Product short description will appear here.</p>
+                
+                <div class="detail-actions">
+                    <div class="quantity-selector">
+                        <button onclick="changeQuantity(-1)">-</button>
+                        <input type="number" id="quantityInput" value="1" min="1" readonly>
+                        <button onclick="changeQuantity(1)">+</button>
+                    </div>
+                    <button class="primary-btn detail-add-to-cart-btn" onclick="addToCartFromDetail()">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                    <button class="detail-wishlist-btn" id="detailWishlistBtn" onclick="addToWishlist(currentProductId, event)">
+                        <i class="far fa-heart"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-button active" onclick="openTab(event, 'Description')">Description</button>
+                    <button class="tab-button" onclick="openTab(event, 'Specifications')">Specifications</button>
+                    <button class="tab-button" onclick="openTab(event, 'Reviews')">Reviews</button>
+                </div>
+
+                <div class="tab-content-area">
+                    <div id="Description" class="tab-content active">
+                        <p id="detailProductFullDescription">This is the full detailed description of the product...</p>
+                    </div>
+                    <div id="Specifications" class="tab-content">
+                         <ul id="specificationsList">
+                            <li>Material: High-grade Polymer</li>
+                            <li>Dimensions: 15cm x 2cm x 2cm</li>
+                            <li>Weight: 50g</li>
+                            <li>Color Options: Blue, Black, Red</li>
+                            <li>Warranty: 1 Year Manufacturer Warranty</li>
+                         </ul>
+                    </div>
+                    <div id="Reviews" class="tab-content">
+                        <p>No reviews yet. Be the first to review this product!</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    
+    <footer class="main-footer" id="contact">
+        <div class="footer-bottom">
+            <p>&copy; 2025 Universal Stationary. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div id="itemAddedModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <i class="fas fa-check-circle modal-icon"></i>
+                <h2 id="modalProductName">Item Added!</h2>
+                <p id="modalMessage">The item has been successfully added to your shopping cart.</p>
+                <div class="modal-actions">
+                    <button class="modal-btn continue-btn" onclick="closeModal()">Continue Shopping</button>
+                    <a href="cart.html" class="modal-btn view-cart-btn" id="modalViewCartBtn">
+                        <i class="fas fa-shopping-cart"></i> View Cart (0 items)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const allProducts = [
+            // Detailed product descriptions added here for better tab content
+            { id: 1, name: 'Premium Ballpoint Pen', price: 9.99, image: 'https://via.placeholder.com/300x300/004085/FFFFFF?text=Pen+Set', description: 'Smooth writing, professional look. An excellent pen for daily office use and signature work. This pen features a precision tip and quick-drying, fade-resistant ink. The metal body provides a balanced feel for extended writing comfort.', rating: 4.5 },
+            { id: 2, name: 'A4 Notebook - 200 Pages', price: 12.50, image: 'https://via.placeholder.com/300x300/FFC107/333333?text=A4+Notebook', description: 'High-quality paper, lay-flat design. Perfect for detailed notes and sketches. The paper is thick, preventing ink bleed-through, and the cover is made from durable, recycled material.', rating: 4.8 },
+            { id: 3, name: 'Desk Organizer', price: 29.99, image: 'https://via.placeholder.com/300x300/333333/FFFFFF?text=Organizer', description: 'Metal mesh, 6 compartments. Keeps your workspace tidy and clutter-free with a sleek, modern look. It has dedicated spaces for pens, scissors, and sticky notes.', rating: 4.2 },
+            { id: 4, name: 'Assorted Highlighter Pack (6)', price: 7.99, image: 'https://via.placeholder.com/300x300/007bff/FFFFFF?text=Highlighters', description: 'Bright, non-smearing ink. Perfect for studying and marking important texts. The colors are vibrant and the chisel tip allows for both thin and thick lines.', rating: 4.6 },
+            { id: 5, name: 'Geometric Ruler Set', price: 4.50, image: 'https://via.placeholder.com/300x300/28a745/FFFFFF?text=Ruler+Set', description: 'Durable plastic, accurate measurements. Essential for school and technical drawing. Includes 30cm ruler, protractor, and two set squares.', rating: 4.0 },
+            { id: 6, name: 'Luxury Gel Pen (Black)', price: 6.75, image: 'https://via.placeholder.com/300x300/dc3545/FFFFFF?text=Gel+Pen', description: 'Quick-dry ink, ergonomic grip. Provides a superior, effortless writing experience. The ink flows smoothly without skipping, ideal for quick note-taking.', rating: 4.7 },
+            { id: 7, name: 'Sticky Notes Cube', price: 3.99, image: 'https://via.placeholder.com/300x300/fd7e14/FFFFFF?text=Sticky+Notes', description: '5 bright colors, strong adhesive. Great for reminders and quick notes. Each pad has 100 sheets.', rating: 4.3 },
+            { id: 8, name: 'Portable Stapler', price: 15.00, image: 'https://via.placeholder.com/300x300/6f42c1/FFFFFF?text=Stapler', description: 'Compact and powerful. Easy to carry and handles up to 20 pages. Includes a box of 1000 staples.', rating: 4.1 },
+            { id: 9, name: 'Watercolor Pencil Set (12)', price: 19.99, image: 'https://via.placeholder.com/300x300/20c997/FFFFFF?text=Watercolor+Pencils', description: 'Vibrant, blendable colors. Ideal for artists and creative projects. The colors can be blended with water to create watercolor effects.', rating: 4.9 },
+            { id: 10, name: 'File Folders (Pack of 10)', price: 5.99, image: 'https://via.placeholder.com/300x300/17a2b8/FFFFFF?text=Folders', description: 'Assorted colors, heavy duty. Keep your documents organized. Made from thick, tear-resistant cardboard.', rating: 4.4 },
+            { id: 11, name: 'Correction Tape', price: 2.50, image: 'https://via.placeholder.com/300x300/e83e8c/FFFFFF?text=Correction+Tape', description: 'Smooth application, instant rewrite. A clean alternative to fluid. Tape width is 5mm and length is 10m.', rating: 4.5 },
+            { id: 12, name: 'Eraser Pack (4)', price: 1.99, image: 'https://via.placeholder.com/300x300/ffc107/000000?text=Erasers', description: 'Latex-free, smudge-resistant. Essential school supply. Removes pencil marks cleanly without tearing paper.', rating: 4.0 },
+            { id: 13, name: 'Geometry Box Deluxe', price: 14.99, image: 'https://via.placeholder.com/300x300/6c757d/FFFFFF?text=Geometry+Box', description: 'All essential tools included. High-quality compass and divider. Comes in a durable metal case.', rating: 4.7 },
+            { id: 14, name: 'Calligraphy Set', price: 35.00, image: 'https://via.placeholder.com/300x300/004085/FFC107?text=Calligraphy+Set', description: '5 nibs and 3 ink colors. Start your journey into beautiful handwriting. Includes practice paper.', rating: 4.8 },
+            { id: 15, name: 'A5 Daily Planner', price: 18.99, image: 'https://via.placeholder.com/300x300/007bff/000000?text=A5+Planner', description: 'Undated, 365 pages. Organize your life and boost productivity. Features monthly and weekly layouts.', rating: 4.6 },
+            { id: 16, name: 'Permanent Markers (Black, 2-pack)', price: 8.99, image: 'https://via.placeholder.com/300x300/343a40/FFFFFF?text=Markers', description: 'Quick-drying, permanent ink. Great for labeling and art projects. Chisel tip for versatility.', rating: 4.5 },
+        ];
+        
+        let currentProductId = 1; 
+
+        /* --- Cart Management & Helpers --- */
+        function getCart() { return JSON.parse(localStorage.getItem('shoppingCart')) || []; }
+        function saveCart(cart) { localStorage.setItem('shoppingCart', JSON.stringify(cart)); updateCartCount(); }
+        function updateCartCount() {
+            const cart = getCart();
+            const totalItems = cart.reduce((total, item) => total + item.quantity, 0); 
+            const cartCountElement = document.querySelector('.cart-count');
+            if(cartCountElement) { cartCountElement.textContent = totalItems; }
+            return totalItems;
+        }
+
+        function getRatingHTML(rating) {
+             let stars = '';
+            for (let i = 1; i <= 5; i++) {
+                if (i <= rating) {
+                    stars += '<i class="fas fa-star filled"></i>';
+                } else if (i - 0.5 <= rating) {
+                    stars += '<i class="fas fa-star-half-alt filled"></i>';
+                } else {
+                    stars += '<i class="far fa-star"></i>';
+                }
+            }
+            return stars + ` (${rating})`;
+        };
+
+        /* --- Wishlist Core Functions --- */
+        function getWishlist() {
+            return JSON.parse(localStorage.getItem('userWishlist')) || [];
+        }
+
+        function saveWishlist(wishlist) {
+            localStorage.setItem('userWishlist', JSON.stringify(wishlist));
+        }
+
+        function isProductInWishlist(productId) {
+            const wishlist = getWishlist();
+            return wishlist.some(item => item.id === productId);
+        }
+
+        function addToWishlist(productId, event) {
+            if (event) {
+                event.stopPropagation();
+                event.preventDefault();
+            }
+            
+            let wishlist = getWishlist();
+            const product = allProducts.find(p => p.id === productId); 
+            if (!product) return;
+
+            let itemIndex = wishlist.findIndex(item => item.id === productId);
+            
+            const btn = document.getElementById('detailWishlistBtn');
+            const icon = btn ? btn.querySelector('i') : null;
+
+            if (itemIndex > -1) {
+                // Item is already in wishlist -> REMOVE IT
+                wishlist.splice(itemIndex, 1);
+                if (icon) {
+                    icon.classList.remove('fas');
+                    icon.classList.add('far');
+                    btn.classList.remove('wished');
+                }
+            } else {
+                // Item is NOT in wishlist -> ADD IT
+                wishlist.push({
+                    id: product.id,
+                    name: product.name,
+                    price: product.price,
+                    image: product.image,
+                });
+                if (icon) {
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                    btn.classList.add('wished');
+                }
+            }
+
+            saveWishlist(wishlist);
+        }
+        /* --- End Wishlist Functions --- */
+
+
+        function loadProductDetail() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = parseInt(urlParams.get('id')) || 1; 
+            currentProductId = productId;
+            const product = allProducts.find(p => p.id === productId);
+            const wishlistBtn = document.getElementById('detailWishlistBtn');
+            const wishlistIcon = wishlistBtn ? wishlistBtn.querySelector('i') : null;
+
+            if (product) {
+                document.getElementById('detailPageTitle').textContent = product.name + ' | Universal Stationary';
+                document.getElementById('detailProductName').textContent = product.name;
+                document.getElementById('detailProductPrice').textContent = `$${product.price.toFixed(2)}`;
+                const shortDesc = product.description.split('. ')[0] + '.';
+                document.getElementById('detailProductShortDescription').textContent = shortDesc;
+                document.getElementById('detailProductFullDescription').textContent = product.description;
+                const imageUrl = product.image.replace('300x300', '500x500');
+                document.getElementById('detailProductImage').src = imageUrl; 
+                document.getElementById('detailProductRating').innerHTML = getRatingHTML(product.rating);
+
+                // Update Wishlist Button State
+                if (isProductInWishlist(productId)) {
+                    wishlistBtn.classList.add('wished');
+                    wishlistIcon.classList.remove('far');
+                    wishlistIcon.classList.add('fas');
+                } else {
+                    wishlistBtn.classList.remove('wished');
+                    wishlistIcon.classList.remove('fas');
+                    wishlistIcon.classList.add('far');
+                }
+
+            } 
+            updateCartCount(); 
+        }
+
+        function changeQuantity(change) {
+            const input = document.getElementById('quantityInput');
+            let quantity = parseInt(input.value);
+            quantity = quantity + change;
+            if (quantity < 1) quantity = 1;
+            input.value = quantity;
+        }
+        
+        // Tab functionality
+        function openTab(evt, tabName) {
+            let i, tabcontent, tabbuttons;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove('active');
+            }
+            tabbuttons = document.getElementsByClassName("tab-button");
+            for (i = 0; i < tabbuttons.length; i++) {
+                tabbuttons[i].classList.remove('active');
+            }
+            document.getElementById(tabName).classList.add('active');
+            evt.currentTarget.classList.add('active');
+        }
+
+
+        /* --- Add to Cart from Detail Page (Updated to use Popup) --- */
+        function addToCartFromDetail() {
+            const productId = currentProductId;
+            const quantity = parseInt(document.getElementById('quantityInput').value);
+            const product = allProducts.find(p => p.id === productId);
+
+            if (!product) {
+                alert("Product data not available.");
+                return;
+            }
+
+            let cart = getCart();
+            let itemIndex = cart.findIndex(item => item.id === productId);
+
+            if (itemIndex > -1) {
+                cart[itemIndex].quantity += quantity;
+            } else {
+                cart.push({
+                    id: product.id,
+                    name: product.name,
+                    price: product.price,
+                    image: product.image,
+                    quantity: quantity
+                });
+            }
+            
+            saveCart(cart);
+
+            // 🔥 POPUP KO CALL KAREIN 🔥
+            const totalItems = updateCartCount();
+            openModal(`${quantity} x ${product.name}`, totalItems);
+        }
+
+        /* --- Popup/Modal Functions --- */
+        const modal = document.getElementById("itemAddedModal");
+        const modalProductName = document.getElementById("modalProductName");
+        const modalMessage = document.getElementById("modalMessage");
+        const modalViewCartBtn = document.getElementById("modalViewCartBtn");
+        
+        function openModal(productName, totalItems) {
+            modalProductName.innerHTML = `<i class="fas fa-check-circle modal-icon"></i> Item Added!`;
+            modalMessage.innerHTML = `**${productName}** has been successfully added to your cart.`;
+            modalViewCartBtn.innerHTML = `<i class="fas fa-shopping-cart"></i> View Cart (${totalItems} items)`;
+            modal.style.display = "flex"; 
+        }
+
+        function closeModal() {
+            modal.style.display = "none";
+        }
+
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+        /* --- End Popup/Modal Functions --- */
+
+        document.addEventListener('DOMContentLoaded', loadProductDetail);
+    </script>
+</body>
+</html>

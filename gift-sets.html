@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Sets - Stationery Bundles</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>🎁 Stationery Gift Sets</h2>
+            <p>Pre-packaged and beautifully curated stationery sets, perfect for birthdays, promotions, and festivals. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-gift"></i> Gift Theme</h4>
+                    <label><input type="checkbox" value="executive"> Executive/Office</label>
+                    <label><input type="checkbox" value="art"> Art & Creativity</label>
+                    <label><input type="checkbox" value="kids-birthday"> Kids Birthday Set</label>
+                    <label><input type="checkbox" value="journaling"> Journaling/Planning</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-499"> Under ₹500</label>
+                    <label><input type="radio" name="price" value="500-1499"> ₹500 - ₹1499</label>
+                    <label><input type="radio" name="price" value="1500-infinity"> ₹1500+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-box-open"></i> Key Item</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all">All</span>
+                        <span class="color-swatch pen-set" title="pen-set" style="background-color: #A9A9A9;">Premium Pen</span>
+                        <span class="color-swatch journal" title="journal" style="background-color: #a0522d;">Journal/Planner</span>
+                        <span class="color-swatch colors" title="colors" style="background-color: #f7b731;">Coloring Kit</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="executive" data-color="pen-set" data-popularity="980" data-price-val="2500">
+                    <div class="product-badge best-seller">Luxury</div>
+                    <img src="https://via.placeholder.com/250x200?text=Parker+Gift+Set" alt="Parker Pen Gift Set">
+                    <div class="product-info">
+                        <span class="product-brand">Parker</span>
+                        <h4 class="product-title">Vector Roller Ball Pen & Diary Gift Set</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹2500</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="kids-birthday" data-color="colors" data-popularity="800" data-price-val="350">
+                    <div class="product-badge new-arrival">Party Favor</div>
+                    <img src="https://via.placeholder.com/250x200?text=Kids+Color+Set" alt="Kids Color Set">
+                    <div class="product-info">
+                        <span class="product-brand">Doms</span>
+                        <h4 class="product-title">Mega Colouring Kit for Kids (50 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="art" data-color="colors" data-popularity="1000" data-price-val="799">
+                    <img src="https://via.placeholder.com/250x200?text=Sketch+Set" alt="Sketching Set">
+                    <div class="product-info">
+                        <span class="product-brand">Brustro</span>
+                        <h4 class="product-title">Basic Sketching & Charcoal Artist Set (20 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹799</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="journaling" data-color="journal" data-popularity="600" data-price-val="1499">
+                    <div class="product-badge limited-stock">Planner Set</div>
+                    <img src="https://via.placeholder.com/250x200?text=Planner+Kit" alt="Planner Gift Set">
+                    <div class="product-info">
+                        <span class="product-brand">The Productive Co.</span>
+                        <h4 class="product-title">Premium Goal Planner and Pen Gift Box</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹1499</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="executive" data-color="pen-set" data-popularity="750" data-price-val="599">
+                    <img src="https://via.placeholder.com/250x200?text=Pen+Holder+Gift" alt="Pen Holder Gift">
+                    <div class="product-info">
+                        <span class="product-brand">Cello</span>
+                        <h4 class="product-title">Executive Desk Gift Set (Pen Stand + Pen)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹599</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="kids-birthday" data-color="colors" data-popularity="850" data-price-val="420">
+                    <div class="product-badge sale">SALE 10% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Pencil+Box+Gift" alt="Pencil Box Gift Set">
+                    <div class="product-info">
+                        <span class="product-brand">Faber-Castell</span>
+                        <h4 class="product-title">School Kit Pencil Box & Accessories</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹420</span><span class="old-price">₹465</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="art" data-color="colors" data-popularity="990" data-price-val="1999">
+                    <img src="https://via.placeholder.com/250x200?text=Wooden+Art+Set" alt="Wooden Art Set">
+                    <div class="product-info">
+                        <span class="product-brand">Royal & Langnickel</span>
+                        <h4 class="product-title">Wooden Easel Art Set (120 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹1999</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="journaling" data-color="journal" data-popularity="450" data-price-val="899">
+                    <img src="https://via.placeholder.com/250x200?text=Bullet+Journal+Kit" alt="Bullet Journal Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Bullet Journal Starter Kit with Stencils & Pens</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹899</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="executive" data-color="pen-set" data-popularity="900" data-price-val="499">
+                    <div class="product-badge best-seller">Roller Pen</div>
+                    <img src="https://via.placeholder.com/250x200?text=Roller+Pen+Set" alt="Roller Pen Set">
+                    <div class="product-info">
+                        <span class="product-brand">Pilot</span>
+                        <h4 class="product-title">Pilot V5 Roller Pen Gift Box (2 Pens)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹499</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="art" data-color="colors" data-popularity="950" data-price-val="1299">
+                    <img src="https://via.placeholder.com/250x200?text=Watercolour+Set" alt="Watercolour Set">
+                    <div class="product-info">
+                        <span class="product-brand">Camel</span>
+                        <h4 class="product-title">Professional Watercolour Pan Set (24 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹1299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="kids-birthday" data-color="colors" data-popularity="200" data-price-val="299">
+                    <div class="product-badge sale">25% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Crayon+Set" alt="Crayon Gift Set">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Jumbo Crayon and Coloring Book Gift Pack</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹299</span><span class="old-price">₹400</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="journaling" data-color="journal" data-popularity="150" data-price-val="650">
+                    <img src="https://via.placeholder.com/250x200?text=Calligraphy+Kit" alt="Calligraphy Starter Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Artline</span>
+                        <h4 class="product-title">Calligraphy Pen Starter Set with Journal</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹650</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

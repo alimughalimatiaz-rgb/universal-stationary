@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drawing Tools - Geometry & Drafting</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>📏 Drawing & Geometry Tools</h2>
+            <p>Precision instruments for technical drawing, geometry, and drafting work. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-drafting-compass"></i> Tool Type</h4>
+                    <label><input type="checkbox" value="compass"> Compasses/Dividers</label>
+                    <label><input type="checkbox" value="set-square"> Set Squares/Protractor</label>
+                    <label><input type="checkbox" value="template"> Drawing Templates/Stencils</label>
+                    <label><input type="checkbox" value="board"> Drawing Boards/Clips</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-199"> Under ₹200</label>
+                    <label><input type="radio" name="price" value="200-499"> ₹200 - ₹499</label>
+                    <label><input type="radio" name="price" value="500-infinity"> ₹500+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-cog"></i> Main Material</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all">All</span>
+                        <span class="color-swatch metal" title="metal" style="background-color: #A9A9A9;">Metal</span>
+                        <span class="color-swatch plastic" title="plastic" style="background-color: #5d9cec;">Plastic/Acrylic</span>
+                        <span class="color-swatch wood" title="wood" style="background-color: #a0522d;">Wood/Board</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="compass" data-color="metal" data-popularity="980" data-price-val="150">
+                    <div class="product-badge best-seller">Student Favorite</div>
+                    <img src="https://via.placeholder.com/250x200?text=Metal+Compass" alt="Metal Compass">
+                    <div class="product-info">
+                        <span class="product-brand">Apsara</span>
+                        <h4 class="product-title">Metal Compass Box (Geometry Set)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹150</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="set-square" data-color="plastic" data-popularity="800" data-price-val="99">
+                    <div class="product-badge new-arrival">Clear Acrylic</div>
+                    <img src="https://via.placeholder.com/250x200?text=Set+Square+Protractor" alt="Set Square Protractor">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Acrylic Set Square and Protractor Combo</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹99</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="template" data-color="plastic" data-popularity="1000" data-price-val="299">
+                    <img src="https://via.placeholder.com/250x200?text=Circle+Template" alt="Circle Template">
+                    <div class="product-info">
+                        <span class="product-brand">Maped</span>
+                        <h4 class="product-title">Geometry Circle and Curve Template</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="board" data-color="wood" data-popularity="600" data-price-val="1200">
+                    <div class="product-badge limited-stock">A3 Size</div>
+                    <img src="https://via.placeholder.com/250x200?text=A3+Drawing+Board" alt="A3 Drawing Board">
+                    <div class="product-info">
+                        <span class="product-brand">Isomars</span>
+                        <h4 class="product-title">A3 Mini Drafting Drawing Board</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹1200</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="compass" data-color="metal" data-popularity="750" data-price-val="450">
+                    <img src="https://via.placeholder.com/250x200?text=Drafting+Compass" alt="Drafting Compass">
+                    <div class="product-info">
+                        <span class="product-brand">Faber-Castell</span>
+                        <h4 class="product-title">Precision Drafting Compass with Extender</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹450</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="set-square" data-color="plastic" data-popularity="850" data-price-val="199">
+                    <div class="product-badge sale">SALE 20% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Large+Set+Squares" alt="Large Set Squares">
+                    <div class="product-info">
+                        <span class="product-brand">Brustro</span>
+                        <h4 class="product-title">Large Acrylic Set Squares (30cm, Set of 2)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹199</span><span class="old-price">₹250</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="template" data-color="plastic" data-popularity="990" data-price-val="399">
+                    <img src="https://via.placeholder.com/250x200?text=Architect+Template" alt="Architect Template">
+                    <div class="product-info">
+                        <span class="product-brand">Staedtler</span>
+                        <h4 class="product-title">Architectural Symbols Drawing Template</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹399</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="board" data-color="wood" data-popularity="450" data-price-val="550">
+                    <img src="https://via.placeholder.com/250x200?text=A4+Drawing+Board" alt="A4 Drawing Board">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">A4 MDF Drawing Board with Clips</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹550</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="compass" data-color="metal" data-popularity="900" data-price-val="299">
+                    <div class="product-badge best-seller">Precision</div>
+                    <img src="https://via.placeholder.com/250x200?text=Dividers+Set" alt="Dividers Set">
+                    <div class="product-info">
+                        <span class="product-brand">Kores</span>
+                        <h4 class="product-title">Professional Spring Bow Divider Set</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="set-square" data-color="plastic" data-popularity="950" data-price-val="350">
+                    <img src="https://via.placeholder.com/250x200?text=Rolling+Ruler" alt="Rolling Ruler">
+                    <div class="product-info">
+                        <span class="product-brand">Maped</span>
+                        <h4 class="product-title">Rolling Parallel Ruler (30cm)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="template" data-color="plastic" data-popularity="200" data-price-val="170">
+                    <div class="product-badge sale">40% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Letter+Stencils" alt="Letter Stencils">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Letter and Number Stencils Set (Plastic)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹170</span><span class="old-price">₹280</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="board" data-color="wood" data-popularity="150" data-price-val="750">
+                    <img src="https://via.placeholder.com/250x200?text=Mini+Drafting+Table" alt="Mini Drafting Table">
+                    <div class="product-info">
+                        <span class="product-brand">Isomars</span>
+                        <h4 class="product-title">Portable Drafting Table (Mini Size)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹750</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/drawing-tools.html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

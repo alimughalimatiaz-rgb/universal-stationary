@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Files & Folders - Organization Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>🗂️ Files & Folders</h2>
+            <p>Keep your documents organized, safe, and easily accessible with our premium filing solutions. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-box"></i> Product Type</h4>
+                    <label><input type="checkbox" value="lever-arch"> Lever Arch Files</label>
+                    <label><input type="checkbox" value="expanding-file"> Expanding Files</label>
+                    <label><input type="checkbox" value="ring-binder"> Ring Binders</label>
+                    <label><input type="checkbox" value="folder"> Simple Folders/Covers</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-199"> Under ₹200</label>
+                    <label><input type="radio" name="price" value="200-499"> ₹200 - ₹499</label>
+                    <label><input type="radio" name="price" value="500-infinity"> ₹500+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-palette"></i> Color</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all"></span>
+                        <span class="color-swatch black" title="black"></span>
+                        <span class="color-swatch blue" title="blue"></span>
+                        <span class="color-swatch red" title="red"></span>
+                        <span class="color-swatch green" title="green"></span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="lever-arch" data-color="blue" data-popularity="980" data-price-val="350">
+                    <div class="product-badge best-seller">Office Standard</div>
+                    <img src="https://via.placeholder.com/250x200?text=Lever+Arch+File" alt="A4 Lever Arch File">
+                    <div class="product-info">
+                        <span class="product-brand">Solo</span>
+                        <h4 class="product-title">Heavy Duty A4 Lever Arch File (80mm)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹350</span><span class="old-price">₹400</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="expanding-file" data-color="black" data-popularity="800" data-price-val="799">
+                    <div class="product-badge new-arrival">New</div>
+                    <img src="https://via.placeholder.com/250x200?text=Expanding+File" alt="13 Pocket Expanding File">
+                    <div class="product-info">
+                        <span class="product-brand">Deli</span>
+                        <h4 class="product-title">13 Pocket Expanding File Folder (A4)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹799</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="ring-binder" data-color="red" data-popularity="900" data-price-val="180">
+                    <img src="https://via.placeholder.com/250x200?text=Ring+Binder" alt="PVC Ring Binder">
+                    <div class="product-info">
+                        <span class="product-brand">Storex</span>
+                        <h4 class="product-title">2 Ring PVC Binder (Red)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹180</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="folder" data-color="green" data-popularity="650" data-price-val="59">
+                    <div class="product-badge limited-stock">Best Value</div>
+                    <img src="https://via.placeholder.com/250x200?text=File+Cover" alt="Paper File Cover">
+                    <div class="product-info">
+                        <span class="product-brand">Camlin</span>
+                        <h4 class="product-title">Basic Paper File Cover (Pack of 10)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹59</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="expanding-file" data-color="red" data-popularity="700" data-price-val="320">
+                    <img src="https://via.placeholder.com/250x200?text=Accordion+File" alt="Accordion File Bag">
+                    <div class="product-info">
+                        <span class="product-brand">Joyko</span>
+                        <h4 class="product-title">Accordion File Organizer Bag</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.1)</div>
+                        <div class="price"><span class="current-price">₹320</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="ring-binder" data-color="blue" data-popularity="850" data-price-val="299">
+                    <div class="product-badge sale">SALE 15% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=2D+Ring+File" alt="2D Ring Binder">
+                    <div class="product-info">
+                        <span class="product-brand">Fevicol</span>
+                        <h4 class="product-title">Heavy Duty 2D Ring File</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹299</span><span class="old-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="lever-arch" data-color="black" data-popularity="990" data-price-val="650">
+                    <img src="https://via.placeholder.com/250x200?text=Premium+Arch" alt="PU Leather Arch File">
+                    <div class="product-info">
+                        <span class="product-brand">Luxor</span>
+                        <h4 class="product-title">PU Leather Lever Arch File</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹650</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="folder" data-color="blue" data-popularity="450" data-price-val="120">
+                    <img src="https://via.placeholder.com/250x200?text=Document+Bag" alt="Clear Document Wallet">
+                    <div class="product-info">
+                        <span class="product-brand">Kores</span>
+                        <h4 class="product-title">Clear Document Wallet (A4, Set of 5)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹120</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="ring-binder" data-color="green" data-popularity="750" data-price-val="420">
+                    <div class="product-badge best-seller">Eco-Friendly</div>
+                    <img src="https://via.placeholder.com/250x200?text=Green+Binder" alt="A3 Ring Binder">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">A3 Presentation Ring Binder</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹420</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="expanding-file" data-color="red" data-popularity="950" data-price-val="550">
+                    <img src="https://via.placeholder.com/250x200?text=Zip+Organizer" alt="A4 Zip Organizer">
+                    <div class="product-info">
+                        <span class="product-brand">Amaboss</span>
+                        <h4 class="product-title">A4 Zip Expanding Organizer</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹550</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="lever-arch" data-color="green" data-popularity="200" data-price-val="250">
+                    <div class="product-badge sale">20% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Slim+File" alt="Slim Lever Arch">
+                    <div class="product-info">
+                        <span class="product-brand">Esselte</span>
+                        <h4 class="product-title">Slim Lever Arch File (Green)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹250</span><span class="old-price">₹310</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="folder" data-color="black" data-popularity="150" data-price-val="199">
+                    <img src="https://via.placeholder.com/250x200?text=Presentation+Cover" alt="Presentation Folder">
+                    <div class="product-info">
+                        <span class="product-brand">Claro</span>
+                        <h4 class="product-title">Clear Pocket Presentation Folder</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

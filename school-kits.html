@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Kits - Back to School Essentials</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>🎒 School Kits & Combos</h2>
+            <p>Ready-to-go combos containing all the essential items for the academic year. Perfect for students. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-pencil-ruler"></i> Kit Type</h4>
+                    <label><input type="checkbox" value="full-stationery"> Full Stationery Kit</label>
+                    <label><input type="checkbox" value="geometry"> Geometry & Math Kit</label>
+                    <label><input type="checkbox" value="art"> Art & Craft Kit</label>
+                    <label><input type="checkbox" value="writing"> Pen/Pencil Writing Kit</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-199"> Under ₹200</label>
+                    <label><input type="radio" name="price" value="200-499"> ₹200 - ₹499</label>
+                    <label><input type="radio" name="price" value="500-infinity"> ₹500+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-tags"></i> Brand/Theme</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all">All</span>
+                        <span class="color-swatch apsara" title="apsara" style="background-color: #f7b731;">Apsara/Natraj</span>
+                        <span class="color-swatch doms" title="doms" style="background-color: #d9534f;">DOMS/Faber</span>
+                        <span class="color-swatch art-brand" title="art-brand" style="background-color: #5d9cec;">Art Brands</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="full-stationery" data-color="apsara" data-popularity="980" data-price-val="250">
+                    <div class="product-badge best-seller">Value Pack</div>
+                    <img src="https://via.placeholder.com/250x200?text=Apsara+Kit" alt="Apsara Stationery Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Apsara</span>
+                        <h4 class="product-title">Complete School Stationery Kit (12 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹250</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="writing" data-color="apsara" data-popularity="800" data-price-val="120">
+                    <div class="product-badge new-arrival">Pencil Only</div>
+                    <img src="https://via.placeholder.com/250x200?text=Natraj+Pencil+Kit" alt="Natraj Pencil Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Natraj</span>
+                        <h4 class="product-title">Pencil & Eraser Writing Kit (10 Pencils)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹120</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="geometry" data-color="doms" data-popularity="1000" data-price-val="199">
+                    <img src="https://via.placeholder.com/250x200?text=DOMS+Geometry" alt="DOMS Geometry Box">
+                    <div class="product-info">
+                        <span class="product-brand">DOMS</span>
+                        <h4 class="product-title">Premium Geometry Box (10 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="art" data-color="art-brand" data-popularity="600" data-price-val="799">
+                    <div class="product-badge limited-stock">Master Set</div>
+                    <img src="https://via.placeholder.com/250x200?text=Art+Supply+Kit" alt="Art Supply Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Camlin</span>
+                        <h4 class="product-title">Mega Art Supply Kit (Watercolors, Crayons, Sketchpens)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹799</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="full-stationery" data-color="doms" data-popularity="750" data-price-val="550">
+                    <img src="https://via.placeholder.com/250x200?text=Faber+School+Kit" alt="Faber-Castell School Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Faber-Castell</span>
+                        <h4 class="product-title">Premium School Kit with Colour Pencils (20 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹550</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="writing" data-color="doms" data-popularity="850" data-price-val="299">
+                    <div class="product-badge sale">SALE 15% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Pen+Set+Kit" alt="Pen Set Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Cello</span>
+                        <h4 class="product-title">Blue Ball Pen & Refill Value Kit (10 Pens)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹299</span><span class="old-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="geometry" data-color="apsara" data-popularity="990" data-price-val="140">
+                    <img src="https://via.placeholder.com/250x200?text=Natraj+Geometry" alt="Natraj Geometry Box">
+                    <div class="product-info">
+                        <span class="product-brand">Natraj</span>
+                        <h4 class="product-title">Natraj Plastic Geometry Box (7 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹140</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="art" data-color="art-brand" data-popularity="450" data-price-val="399">
+                    <img src="https://via.placeholder.com/250x200?text=Poster+Color+Kit" alt="Poster Color Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Camlin</span>
+                        <h4 class="product-title">Poster Color Set with Brush (12 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹399</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="full-stationery" data-color="apsara" data-popularity="900" data-price-val="450">
+                    <div class="product-badge best-seller">Mega Set</div>
+                    <img src="https://via.placeholder.com/250x200?text=Apsara+Mega+Kit" alt="Apsara Mega Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Apsara</span>
+                        <h4 class="product-title">Apsara Scholars Pack (Pencil, Pen, Geometry, Eraser)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹450</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="writing" data-color="doms" data-popularity="950" data-price-val="350">
+                    <img src="https://via.placeholder.com/250x200?text=DOMS+Pen+Set" alt="DOMS Pen Set">
+                    <div class="product-info">
+                        <span class="product-brand">DOMS</span>
+                        <h4 class="product-title">DOMS Combo Pen Set (Ballpoint, Gel, Fine Liner)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="geometry" data-color="doms" data-popularity="200" data-price-val="250">
+                    <div class="product-badge sale">20% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Faber+Geometry+Set" alt="Faber-Castell Geometry Set">
+                    <div class="product-info">
+                        <span class="product-brand">Faber-Castell</span>
+                        <h4 class="product-title">Geometry Box Set in Tin Case (9 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹250</span><span class="old-price">₹310</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="art" data-color="art-brand" data-popularity="150" data-price-val="650">
+                    <img src="https://via.placeholder.com/250x200?text=Sketchbook+Kit" alt="Sketchbook Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Brustro</span>
+                        <h4 class="product-title">A4 Sketchbook and Pencil Kit (12 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹650</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizers - Desk & Filing Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>🗄️ Organizers & Storage</h2>
+            <p>Keep your workspace clutter-free with multi-tier file trays, pen holders, and desktop storage cabinets. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-inbox"></i> Organizer Type</h4>
+                    <label><input type="checkbox" value="desk-set"> Desk Organizer Sets</label>
+                    <label><input type="checkbox" value="file-tray"> File Trays/Cabinets</label>
+                    <label><input type="checkbox" value="pen-holder"> Pen Holders/Cups</label>
+                    <label><input type="checkbox" value="magazine"> Magazine/Book Holders</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-299"> Under ₹300</label>
+                    <label><input type="radio" name="price" value="300-699"> ₹300 - ₹699</label>
+                    <label><input type="radio" name="price" value="700-infinity"> ₹700+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-cog"></i> Material</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all">All</span>
+                        <span class="color-swatch plastic" title="plastic" style="background-color: #5d9cec;">Plastic</span>
+                        <span class="color-swatch metal" title="metal" style="background-color: #A9A9A9;">Metal Mesh</span>
+                        <span class="color-swatch wood" title="wood" style="background-color: #a0522d;">Wood/Bamboo</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="desk-set" data-color="metal" data-popularity="980" data-price-val="799">
+                    <div class="product-badge best-seller">7-in-1 Set</div>
+                    <img src="https://via.placeholder.com/250x200?text=Mesh+Organizer" alt="Mesh Desk Organizer Set">
+                    <div class="product-info">
+                        <span class="product-brand">Amazon Basics</span>
+                        <h4 class="product-title">Metal Mesh Desktop Organizer Set (Black)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹799</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="pen-holder" data-color="plastic" data-popularity="800" data-price-val="149">
+                    <div class="product-badge new-arrival">Multicolor</div>
+                    <img src="https://via.placeholder.com/250x200?text=Pen+Holder+Cup" alt="Plastic Pen Holder">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Round Plastic Pen Holder Cup</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹149</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="file-tray" data-color="plastic" data-popularity="1000" data-price-val="450">
+                    <img src="https://via.placeholder.com/250x200?text=3+Tier+Tray" alt="3 Tier File Tray">
+                    <div class="product-info">
+                        <span class="product-brand">Solo</span>
+                        <h4 class="product-title">3-Tier Vertical Document File Tray (A4)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹450</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="magazine" data-color="wood" data-popularity="600" data-price-val="999">
+                    <div class="product-badge limited-stock">Premium Wood</div>
+                    <img src="https://via.placeholder.com/250x200?text=Bamboo+Holder" alt="Bamboo Magazine Holder">
+                    <div class="product-info">
+                        <span class="product-brand">EcoStyle</span>
+                        <h4 class="product-title">Bamboo Wooden Magazine File Holder</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹999</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="file-tray" data-color="metal" data-popularity="750" data-price-val="650">
+                    <img src="https://via.placeholder.com/250x200?text=Desktop+Cabinet" alt="Desktop File Cabinet">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">5-Drawer Mini Desktop File Cabinet</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹650</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="pen-holder" data-color="metal" data-popularity="850" data-price-val="250">
+                    <div class="product-badge sale">SALE 10% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Mesh+Pen+Holder" alt="Mesh Pen Holder">
+                    <div class="product-info">
+                        <span class="product-brand">Solo</span>
+                        <h4 class="product-title">Metal Mesh Pen & Stationery Holder</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹250</span><span class="old-price">₹280</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="desk-set" data-color="wood" data-popularity="990" data-price-val="1499">
+                    <img src="https://via.placeholder.com/250x200?text=Wooden+Desk+Set" alt="Wooden Desk Set">
+                    <div class="product-info">
+                        <span class="product-brand">The Luxe Desk</span>
+                        <h4 class="product-title">Premium Wooden Desk Organizer Set (5 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹1499</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="magazine" data-color="plastic" data-popularity="450" data-price-val="299">
+                    <img src="https://via.placeholder.com/250x200?text=Plastic+Magazine" alt="Plastic Magazine Holder">
+                    <div class="product-info">
+                        <span class="product-brand">Oddy</span>
+                        <h4 class="product-title">Vertical Plastic Magazine File Holder</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="file-tray" data-color="metal" data-popularity="900" data-price-val="399">
+                    <div class="product-badge best-seller">Single Tray</div>
+                    <img src="https://via.placeholder.com/250x200?text=Single+Mesh+Tray" alt="Single Mesh Tray">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Single Layer Metal Mesh File Tray (A4)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹399</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="pen-holder" data-color="wood" data-popularity="950" data-price-val="499">
+                    <img src="https://via.placeholder.com/250x200?text=Wooden+Pen+Stand" alt="Wooden Pen Stand">
+                    <div class="product-info">
+                        <span class="product-brand">Home Decor</span>
+                        <h4 class="product-title">Wooden Pen Stand with Drawer</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹499</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="desk-set" data-color="plastic" data-popularity="200" data-price-val="350">
+                    <div class="product-badge sale">20% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Plastic+Desk+Set" alt="Plastic Desk Set">
+                    <div class="product-info">
+                        <span class="product-brand">Maped</span>
+                        <h4 class="product-title">Plastic Desk Set with Tape Dispenser</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹350</span><span class="old-price">₹440</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="magazine" data-color="metal" data-popularity="150" data-price-val="720">
+                    <img src="https://via.placeholder.com/250x200?text=Triple+Magazine+Rack" alt="Triple Magazine Rack">
+                    <div class="product-info">
+                        <span class="product-brand">Home Decor</span>
+                        <h4 class="product-title">Triple Vertical Metal Mesh Magazine Rack</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹720</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

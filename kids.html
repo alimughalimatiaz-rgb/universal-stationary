@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Stationery - Fun & Creative</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>🧑‍🎨 Kids Stationery & Fun Sets</h2>
+            <p>Colorful and safe stationery items designed for children, encouraging creativity and learning. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-magic"></i> Product Focus</h4>
+                    <label><input type="checkbox" value="coloring"> Coloring/Painting</label>
+                    <label><input type="checkbox" value="basic-set"> Basic Writing Sets</label>
+                    <label><input type="checkbox" value="craft"> Craft/Clay/Slime</label>
+                    <label><input type="checkbox" value="fancy-item"> Fancy Items (Erasers, Pencils)</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-99"> Under ₹100</label>
+                    <label><input type="radio" name="price" value="100-299"> ₹100 - ₹299</label>
+                    <label><input type="radio" name="price" value="300-infinity"> ₹300+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-child"></i> Age Group</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all">All</span>
+                        <span class="color-swatch pre-school" title="pre-school" style="background-color: #5d9cec;">3 - 5 Yrs</span>
+                        <span class="color-swatch primary" title="primary" style="background-color: #f7b731;">5 - 8 Yrs</span>
+                        <span class="color-swatch junior" title="junior" style="background-color: #d9534f;">8+ Yrs</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="coloring" data-color="primary" data-popularity="980" data-price-val="250">
+                    <div class="product-badge best-seller">Washable</div>
+                    <img src="https://via.placeholder.com/250x200?text=Crayola+Crayons" alt="Crayola Crayons">
+                    <div class="product-info">
+                        <span class="product-brand">Crayola</span>
+                        <h4 class="product-title">Washable Crayons (24 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹250</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="craft" data-color="pre-school" data-popularity="800" data-price-val="99">
+                    <div class="product-badge new-arrival">Non-Toxic</div>
+                    <img src="https://via.placeholder.com/250x200?text=Play+Doh+Set" alt="Play-Doh Mini Set">
+                    <div class="product-info">
+                        <span class="product-brand">Fun Clay</span>
+                        <h4 class="product-title">Modeling Dough Set (4 Colors)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹99</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="basic-set" data-color="primary" data-popularity="1000" data-price-val="199">
+                    <img src="https://via.placeholder.com/250x200?text=School+Set" alt="Basic School Set">
+                    <div class="product-info">
+                        <span class="product-brand">Apsara</span>
+                        <h4 class="product-title">School Basic Set (Pencils, Eraser, Sharpener)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="fancy-item" data-color="junior" data-popularity="600" data-price-val="450">
+                    <div class="product-badge limited-stock">Collector's Edition</div>
+                    <img src="https://via.placeholder.com/250x200?text=Scented+Pen+Set" alt="Scented Gel Pen Set">
+                    <div class="product-info">
+                        <span class="product-brand">ScentCo</span>
+                        <h4 class="product-title">Super Scented Glitter Gel Pen Set (12 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹450</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="coloring" data-color="junior" data-popularity="750" data-price-val="750">
+                    <img src="https://via.placeholder.com/250x200?text=Acrylic+Paints" alt="Kids Acrylic Paint Set">
+                    <div class="product-info">
+                        <span class="product-brand">Camlin</span>
+                        <h4 class="product-title">Acrylic Color Set for Kids (12 Tubes)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹750</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="fancy-item" data-color="primary" data-popularity="850" data-price-val="149">
+                    <div class="product-badge sale">SALE 15% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=3D+Erasers" alt="3D Shaped Erasers">
+                    <div class="product-info">
+                        <span class="product-brand">Doms</span>
+                        <h4 class="product-title">3D Shaped Animal Erasers (Pack of 5)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹149</span><span class="old-price">₹175</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="craft" data-color="primary" data-popularity="990" data-price-val="399">
+                    <img src="https://via.placeholder.com/250x200?text=Slime+Kit" alt="DIY Slime Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Mad Science</span>
+                        <h4 class="product-title">DIY Slime Making Kit (All Ingredients)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹399</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="basic-set" data-color="pre-school" data-popularity="450" data-price-val="120">
+                    <img src="https://via.placeholder.com/250x200?text=Toddler+Pencils" alt="Toddler Pencils">
+                    <div class="product-info">
+                        <span class="product-brand">Faber-Castell</span>
+                        <h4 class="product-title">Thick Grip Toddler Pencils (Pack of 6)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹120</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="coloring" data-color="primary" data-popularity="900" data-price-val="320">
+                    <div class="product-badge best-seller">Oil Pastels</div>
+                    <img src="https://via.placeholder.com/250x200?text=Oil+Pastel+Set" alt="Oil Pastel Set">
+                    <div class="product-info">
+                        <span class="product-brand">Pentel</span>
+                        <h4 class="product-title">Oil Pastels for Kids (25 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹320</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="fancy-item" data-color="junior" data-popularity="950" data-price-val="299">
+                    <img src="https://via.placeholder.com/250x200?text=Unicorn+Set" alt="Unicorn Themed Stationery">
+                    <div class="product-info">
+                        <span class="product-brand">Fantasy Fun</span>
+                        <h4 class="product-title">Unicorn Themed Pencil and Eraser Set</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="basic-set" data-color="junior" data-popularity="200" data-price-val="350">
+                    <div class="product-badge sale">30% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Math+Kit" alt="Basic Math Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Maped</span>
+                        <h4 class="product-title">Math & Geometry Box for Students</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹350</span><span class="old-price">₹500</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="craft" data-color="pre-school" data-popularity="150" data-price-val="270">
+                    <img src="https://via.placeholder.com/250x200?text=Felt+Sheet+Pack" alt="Felt Sheet Pack">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Colored Felt Sheets for Craft (20 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹270</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

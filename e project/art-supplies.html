@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Supplies - Paints, Brushes & Canvas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>🎨 Art Supplies</h2>
+            <p>Unleash your creativity with our range of professional paints, brushes, and drawing tools. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-paint-roller"></i> Product Type</h4>
+                    <label><input type="checkbox" value="paints"> Paints (Acrylic/Oil)</label>
+                    <label><input type="checkbox" value="brushes"> Brushes/Tools</label>
+                    <label><input type="checkbox" value="paper"> Specialty Paper/Canvas</label>
+                    <label><input type="checkbox" value="drawing"> Drawing Pencils/Pastels</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-399"> Under ₹400</label>
+                    <label><input type="radio" name="price" value="400-999"> ₹400 - ₹999</label>
+                    <label><input type="radio" name="price" value="1000-infinity"> ₹1000+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-tint"></i> Primary Color/Shade</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all"></span>
+                        <span class="color-swatch red" title="red"></span>
+                        <span class="color-swatch blue" title="blue"></span>
+                        <span class="color-swatch yellow" title="yellow"></span>
+                        <span class="color-swatch black" title="black"></span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="paints" data-color="blue" data-popularity="980" data-price-val="750">
+                    <div class="product-badge best-seller">Student Favorite</div>
+                    <img src="https://via.placeholder.com/250x200?text=Acrylic+Paint+Set" alt="Acrylic Color Set">
+                    <div class="product-info">
+                        <span class="product-brand">Fevicryl</span>
+                        <h4 class="product-title">Acrylic Color Set (12 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹750</span><span class="old-price">₹850</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="drawing" data-color="black" data-popularity="800" data-price-val="199">
+                    <div class="product-badge new-arrival">Sketching</div>
+                    <img src="https://via.placeholder.com/250x200?text=Pencil+Set" alt="Graphite Pencil Set">
+                    <div class="product-info">
+                        <span class="product-brand">Camlin</span>
+                        <h4 class="product-title">Graphite Pencil Set (10 Grades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="brushes" data-color="all" data-popularity="1000" data-price-val="299">
+                    <img src="https://via.placeholder.com/250x200?text=Brush+Set" alt="Nylon Brush Set">
+                    <div class="product-info">
+                        <span class="product-brand">DOMS</span>
+                        <h4 class="product-title">Synthetic Nylon Brush Set (10 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="paints" data-color="yellow" data-popularity="600" data-price-val="3500">
+                    <div class="product-badge limited-stock">Professional Grade</div>
+                    <img src="https://via.placeholder.com/250x200?text=Oil+Color+Set" alt="Oil Color Set">
+                    <div class="product-info">
+                        <span class="product-brand">Winsor & Newton</span>
+                        <h4 class="product-title">Artist's Oil Colour Set (10 Tubes)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹3500</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="paper" data-color="all" data-popularity="300" data-price-val="350">
+                    <img src="https://via.placeholder.com/250x200?text=Sketch+Pad" alt="Sketching Pad">
+                    <div class="product-info">
+                        <span class="product-brand">Brustro</span>
+                        <h4 class="product-title">A4 Wirebound Sketching Pad (100 GSM)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.1)</div>
+                        <div class="price"><span class="current-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="drawing" data-color="red" data-popularity="750" data-price-val="499">
+                    <div class="product-badge sale">SALE 20% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Soft+Pastels" alt="Soft Pastel Set">
+                    <div class="product-info">
+                        <span class="product-brand">Faber-Castell</span>
+                        <h4 class="product-title">Soft Pastel Set (32 Assorted Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹499</span><span class="old-price">₹620</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="brushes" data-color="all" data-popularity="990" data-price-val="550">
+                    <img src="https://via.placeholder.com/250x200?text=Flat+Brush+Set" alt="Flat Brush Set">
+                    <div class="product-info">
+                        <span class="product-brand">Pidilite</span>
+                        <h4 class="product-title">Acrylic Flat Brush Set (7 Sizes)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹550</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="paper" data-color="all" data-popularity="450" data-price-val="699">
+                    <img src="https://via.placeholder.com/250x200?text=Canvas+Board" alt="Canvas Board Pack">
+                    <div class="product-info">
+                        <span class="product-brand">Camel</span>
+                        <h4 class="product-title">Primed Canvas Board (A3 Size, Pack of 3)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹699</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="paints" data-color="red" data-popularity="900" data-price-val="1200">
+                    <div class="product-badge best-seller">Watercolour</div>
+                    <img src="https://via.placeholder.com/250x200?text=Watercolour+Tubes" alt="Watercolour Tubes">
+                    <div class="product-info">
+                        <span class="product-brand">Schmincke</span>
+                        <h4 class="product-title">Horadam Watercolour Set (12 Half Pans)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹1200</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="drawing" data-color="blue" data-popularity="950" data-price-val="350">
+                    <img src="https://via.placeholder.com/250x200?text=Color+Pencils" alt="Color Pencil Set">
+                    <div class="product-info">
+                        <span class="product-brand">Staedtler</span>
+                        <h4 class="product-title">Ergosoft Colour Pencils (24 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="paper" data-color="all" data-popularity="200" data-price-val="599">
+                    <div class="product-badge sale">30% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Watercolour+Pad" alt="Watercolour Paper Pad">
+                    <div class="product-info">
+                        <span class="product-brand">Strathmore</span>
+                        <h4 class="product-title">Watercolour Paper Pad (300 GSM)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹599</span><span class="old-price">₹850</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="brushes" data-color="all" data-popularity="150" data-price-val="150">
+                    <img src="https://via.placeholder.com/250x200?text=Palette+Knife" alt="Palette Knife Set">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Stainless Steel Palette Knife Set (3 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹150</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Pencils - Drawing & Art</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>🖍️ Color Pencils</h2>
+            <p>Vibrant and high-quality color pencils for every artist, from beginners to professionals. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-palette"></i> Pencil Type</h4>
+                    <label><input type="checkbox" value="wax-based"> Wax-Based (Standard)</label>
+                    <label><input type="checkbox" value="oil-based"> Oil-Based (Artist Grade)</label>
+                    <label><input type="checkbox" value="watercolor"> Watercolor Pencils</label>
+                    <label><input type="checkbox" value="jumbo"> Jumbo/Triangular Grip</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-199"> Under ₹200</label>
+                    <label><input type="radio" name="price" value="200-499"> ₹200 - ₹499</label>
+                    <label><input type="radio" name="price" value="500-infinity"> ₹500+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-sort-numeric-up-alt"></i> Shade Count</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all">All</span>
+                        <span class="color-swatch small" title="small" style="background-color: #5d9cec;">12-24 Shades</span>
+                        <span class="color-swatch medium" title="medium" style="background-color: #f7b731;">36-50 Shades</span>
+                        <span class="color-swatch large" title="large" style="background-color: #d9534f;">72+ Shades</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="wax-based" data-color="small" data-popularity="980" data-price-val="199">
+                    <div class="product-badge best-seller">Student Choice</div>
+                    <img src="https://via.placeholder.com/250x200?text=Faber+24+Pencils" alt="Faber-Castell Color Pencils">
+                    <div class="product-info">
+                        <span class="product-brand">Faber-Castell</span>
+                        <h4 class="product-title">Classic Color Pencils (24 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="jumbo" data-color="small" data-popularity="800" data-price-val="140">
+                    <div class="product-badge new-arrival">Ergonomic Grip</div>
+                    <img src="https://via.placeholder.com/250x200?text=Jumbo+Pencils" alt="Jumbo Triangular Pencils">
+                    <div class="product-info">
+                        <span class="product-brand">DOMS</span>
+                        <h4 class="product-title">Triangular Jumbo Color Pencils (12 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹140</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="watercolor" data-color="medium" data-popularity="1000" data-price-val="499">
+                    <img src="https://via.placeholder.com/250x200?text=Watercolor+Pencils" alt="Watercolor Pencil Set">
+                    <div class="product-info">
+                        <span class="product-brand">Camlin</span>
+                        <h4 class="product-title">Water Color Pencils Set (36 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹499</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="oil-based" data-color="large" data-popularity="600" data-price-val="2500">
+                    <div class="product-badge limited-stock">Professional Grade</div>
+                    <img src="https://via.placeholder.com/250x200?text=Art+Pencils+72" alt="72 Shade Oil Pencils">
+                    <div class="product-info">
+                        <span class="product-brand">Prismacolor</span>
+                        <h4 class="product-title">Premier Soft Core Pencils (72 Colors)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹2500</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="wax-based" data-color="medium" data-popularity="750" data-price-val="399">
+                    <img src="https://via.placeholder.com/250x200?text=Staedtler+Pencils" alt="Staedtler Color Pencils">
+                    <div class="product-info">
+                        <span class="product-brand">Staedtler</span>
+                        <h4 class="product-title">Ergosoft Color Pencils (36 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹399</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="jumbo" data-color="small" data-popularity="850" data-price-val="250">
+                    <div class="product-badge sale">SALE 10% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Triangular+Pencils" alt="Triangular Color Pencils">
+                    <div class="product-info">
+                        <span class="product-brand">Maped</span>
+                        <h4 class="product-title">Triangular Color Pencils (24 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹250</span><span class="old-price">₹280</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="watercolor" data-color="large" data-popularity="990" data-price-val="999">
+                    <img src="https://via.placeholder.com/250x200?text=Watercolour+Pencils+72" alt="72 Watercolour Pencils">
+                    <div class="product-info">
+                        <span class="product-brand">Brustro</span>
+                        <h4 class="product-title">Professional Watercolour Pencils (72 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹999</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="oil-based" data-color="small" data-popularity="450" data-price-val="550">
+                    <img src="https://via.placeholder.com/250x200?text=Oil+Color+Pencils" alt="Oil Color Pencils">
+                    <div class="product-info">
+                        <span class="product-brand">Lykra</span>
+                        <h4 class="product-title">Oil Based Color Pencils (24 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹550</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="wax-based" data-color="medium" data-popularity="900" data-price-val="450">
+                    <div class="product-badge best-seller">Rich Pigment</div>
+                    <img src="https://via.placeholder.com/250x200?text=Rich+Pencil+Set" alt="Rich Pigment Pencils">
+                    <div class="product-info">
+                        <span class="product-brand">Camel</span>
+                        <h4 class="product-title">Artist Grade Color Pencils (48 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹450</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="watercolor" data-color="small" data-popularity="950" data-price-val="299">
+                    <img src="https://via.placeholder.com/250x200?text=Watercolour+Pencils+12" alt="12 Watercolour Pencils">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Basic Watercolour Pencils (12 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="jumbo" data-color="medium" data-popularity="200" data-price-val="350">
+                    <div class="product-badge sale">20% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Thick+Pencils" alt="Thick Core Pencils">
+                    <div class="product-info">
+                        <span class="product-brand">Apsara</span>
+                        <h4 class="product-title">Thick Core Color Pencils (36 Shades)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹350</span><span class="old-price">₹440</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="oil-based" data-color="medium" data-popularity="150" data-price-val="750">
+                    <img src="https://via.placeholder.com/250x200?text=Artist+Set+48" alt="Artist Set 48">
+                    <div class="product-info">
+                        <span class="product-brand">Derwent</span>
+                        <h4 class="product-title">Artist Pencils Metal Tin (48 Colors)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹750</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

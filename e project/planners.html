@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planners & Organizers - Productivity Tools</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/planners.html"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>📅 Planners & Journals</h2>
+            <p>Stay organized and achieve your goals with our wide range of daily, weekly, and academic planners. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-calendar-alt"></i> Planning Horizon</h4>
+                    <label><input type="checkbox" value="yearly"> Yearly/Academic Planners</label>
+                    <label><input type="checkbox" value="weekly"> Weekly/Daily Planners</label>
+                    <label><input type="checkbox" value="journal"> Specialized Journals (Goals/Gratitude)</label>
+                    <label><input type="checkbox" value="undated"> Undated Planners</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-499"> Under ₹500</label>
+                    <label><input type="radio" name="price" value="500-999"> ₹500 - ₹999</label>
+                    <label><input type="radio" name="price" value="1000-infinity"> ₹1000+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-book"></i> Cover Style</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all"></span>
+                        <span class="color-swatch black" title="black"></span>
+                        <span class="color-swatch pink" title="pink" style="background-color: #ffb6c1;"></span>
+                        <span class="color-swatch blue" title="blue"></span>
+                        <span class="color-swatch green" title="green"></span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="yearly" data-color="black" data-popularity="980" data-price-val="1250">
+                    <div class="product-badge best-seller">Premium Edition</div>
+                    <img src="https://via.placeholder.com/250x200?text=Yearly+Planner" alt="A5 Executive Planner">
+                    <div class="product-info">
+                        <span class="product-brand">The Productive Co.</span>
+                        <h4 class="product-title">Executive 2024 Hardcover Planner (A5)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹1250</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="weekly" data-color="blue" data-popularity="800" data-price-val="450">
+                    <div class="product-badge new-arrival">Student Essential</div>
+                    <img src="https://via.placeholder.com/250x200?text=Weekly+Planner" alt="Weekly Spiral Planner">
+                    <div class="product-info">
+                        <span class="product-brand">Classmate</span>
+                        <h4 class="product-title">Spiral Bound Weekly Planner (Undated)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹450</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="journal" data-color="green" data-popularity="1000" data-price-val="299">
+                    <img src="https://via.placeholder.com/250x200?text=Gratitude+Journal" alt="Daily Gratitude Journal">
+                    <div class="product-info">
+                        <span class="product-brand">Happy Mind</span>
+                        <h4 class="product-title">5-Minute Daily Gratitude Journal</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="undated" data-color="pink" data-popularity="600" data-price-val="799">
+                    <div class="product-badge limited-stock">Reusable</div>
+                    <img src="https://via.placeholder.com/250x200?text=Undated+Planner" alt="Undated Goal Planner">
+                    <div class="product-info">
+                        <span class="product-brand">Bloom</span>
+                        <h4 class="product-title">Goal-Setting Undated Planner (Soft Cover)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹799</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="yearly" data-color="blue" data-popularity="750" data-price-val="650">
+                    <img src="https://via.placeholder.com/250x200?text=Academic+Planner" alt="Academic Planner">
+                    <div class="product-info">
+                        <span class="product-brand">Muji Style</span>
+                        <h4 class="product-title">Academic Year Planner (A4 Size)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹650</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="weekly" data-color="pink" data-popularity="850" data-price-val="399">
+                    <div class="product-badge sale">SALE 10% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Daily+Log+Book" alt="Daily Log Book">
+                    <div class="product-info">
+                        <span class="product-brand">Joyful Day</span>
+                        <h4 class="product-title">Daily To-Do List Log Book (180 Pages)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹399</span><span class="old-price">₹440</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="journal" data-color="black" data-popularity="990" data-price-val="1800">
+                    <img src="https://via.placeholder.com/250x200?text=Luxury+Journal" alt="Luxury Leather Journal">
+                    <div class="product-info">
+                        <span class="product-brand">Moleskine</span>
+                        <h4 class="product-title">Classic Leather Bound Journal (Large)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹1800</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="undated" data-color="green" data-popularity="450" data-price-val="350">
+                    <img src="https://via.placeholder.com/250x200?text=Monthly+Planner+Pad" alt="Monthly Planner Pad">
+                    <div class="product-info">
+                        <span class="product-brand">Desk Mate</span>
+                        <h4 class="product-title">Large Undated Monthly Planner Desk Pad</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="yearly" data-color="pink" data-popularity="900" data-price-val="899">
+                    <div class="product-badge best-seller">A5 Size</div>
+                    <img src="https://via.placeholder.com/250x200?text=Financial+Planner" alt="Financial Planner">
+                    <div class="product-info">
+                        <span class="product-brand">Money Flow</span>
+                        <h4 class="product-title">Yearly Financial Budgeting Planner</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹899</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="weekly" data-color="green" data-popularity="950" data-price-val="599">
+                    <img src="https://via.placeholder.com/250x200?text=Productivity+Planner" alt="Weekly Productivity Planner">
+                    <div class="product-info">
+                        <span class="product-brand">FocusPro</span>
+                        <h4 class="product-title">Weekly Productivity Planner (B5 Size)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹599</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="journal" data-color="blue" data-popularity="200" data-price-val="499">
+                    <div class="product-badge sale">20% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Fitness+Journal" alt="Fitness Journal">
+                    <div class="product-info">
+                        <span class="product-brand">FitLife</span>
+                        <h4 class="product-title">3 Month Fitness & Meal Tracking Journal</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹499</span><span class="old-price">₹625</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="undated" data-color="black" data-popularity="150" data-price-val="199">
+                    <img src="https://via.placeholder.com/250x200?text=A6+Planner" alt="Small A6 Planner">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">A6 Undated Pocket Planner</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

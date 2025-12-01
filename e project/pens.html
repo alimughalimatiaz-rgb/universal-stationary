@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pens & Writing - Premium Collection</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>🖋️ Pens & Writing</h2>
+            <p>Discover smooth, reliable, and stylish writing instruments for every need. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-pen-nib"></i> Pen Type</h4>
+                    <label><input type="checkbox" value="gel-pen"> Gel Pen</label>
+                    <label><input type="checkbox" value="ballpoint"> Ballpoint</label>
+                    <label><input type="checkbox" value="fountain"> Fountain Pen</label>
+                    <label><input type="checkbox" value="rollerball"> Rollerball</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-99"> Under ₹100</label>
+                    <label><input type="radio" name="price" value="100-499"> ₹100 - ₹499</label>
+                    <label><input type="radio" name="price" value="500-infinity"> ₹500+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-paint-brush"></i> Ink Color</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all"></span>
+                        <span class="color-swatch black" title="black"></span>
+                        <span class="color-swatch blue" title="blue"></span>
+                        <span class="color-swatch red" title="red"></span>
+                        <span class="color-swatch green" title="green"></span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="gel-pen" data-color="blue" data-popularity="950" data-price-val="499">
+                    <div class="product-badge best-seller">Best Seller</div>
+                    <img src="https://via.placeholder.com/250x200?text=Pen+1" alt="Jotter Stainless Steel GT">
+                    <div class="product-info">
+                        <span class="product-brand">Parker</span>
+                        <h4 class="product-title">Jotter Stainless Steel GT</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹499</span><span class="old-price">₹600</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="rollerball" data-color="black" data-popularity="800" data-price-val="120">
+                    <div class="product-badge new-arrival">New</div>
+                    <img src="https://via.placeholder.com/250x200?text=Pen+2" alt="V5 Liquid Ink Rollerball">
+                    <div class="product-info">
+                        <span class="product-brand">Pilot</span>
+                        <h4 class="product-title">V5 Liquid Ink Rollerball</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹120</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="gel-pen" data-color="red" data-popularity="1000" data-price-val="150">
+                    <img src="https://via.placeholder.com/250x200?text=Pen+3" alt="Trimax Gel Pen Set">
+                    <div class="product-info">
+                        <span class="product-brand">Reynolds</span>
+                        <h4 class="product-title">Trimax Gel Pen (Pack of 5)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹150</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="fountain" data-color="red" data-popularity="600" data-price-val="1800">
+                    <div class="product-badge limited-stock">Limited Stock</div>
+                    <img src="https://via.placeholder.com/250x200?text=Pen+4" alt="Safari Fountain Pen">
+                    <div class="product-info">
+                        <span class="product-brand">Lamy</span>
+                        <h4 class="product-title">Safari Fountain Pen (Red)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹1800</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="ballpoint" data-color="blue" data-popularity="300" data-price-val="15">
+                    <img src="https://via.placeholder.com/250x200?text=Pen+5" alt="Writometer Ball Pen">
+                    <div class="product-info">
+                        <span class="product-brand">Flair</span>
+                        <h4 class="product-title">Writometer Ball Pen</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.1)</div>
+                        <div class="price"><span class="current-price">₹15</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="ballpoint" data-color="green" data-popularity="750" data-price-val="79">
+                    <div class="product-badge sale">SALE 15% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Pen+6" alt="Maxriter Pen Set">
+                    <div class="product-info">
+                        <span class="product-brand">Cello</span>
+                        <h4 class="product-title">Maxriter Pen Set (10 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹79</span><span class="old-price">₹99</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="ballpoint" data-color="black" data-popularity="980" data-price-val="4500">
+                    <img src="https://via.placeholder.com/250x200?text=Pen+7" alt="Legacy Ballpoint Pen">
+                    <div class="product-info">
+                        <span class="product-brand">Sheaffer</span>
+                        <h4 class="product-title">Legacy Ballpoint Pen</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹4500</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="rollerball" data-color="black" data-popularity="450" data-price-val="70">
+                    <img src="https://via.placeholder.com/250x200?text=Pen+8" alt="Eye Fine Roller Pen">
+                    <div class="product-info">
+                        <span class="product-brand">Uniball</span>
+                        <h4 class="product-title">Eye Fine Roller Pen</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹70</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="gel-pen" data-color="blue" data-popularity="900" data-price-val="45">
+                    <div class="product-badge best-seller">Student Choice</div>
+                    <img src="https://via.placeholder.com/250x200?text=Pen+9" alt="Teramax Gel Pen">
+                    <div class="product-info">
+                        <span class="product-brand">Rorito</span>
+                        <h4 class="product-title">Teramax Gel Pen</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹45</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="fountain" data-color="black" data-popularity="990" data-price-val="9500">
+                    <img src="https://via.placeholder.com/250x200?text=Pen+10" alt="Century II Fountain Pen">
+                    <div class="product-info">
+                        <span class="product-brand">Cross</span>
+                        <h4 class="product-title">Century II Fountain Pen</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹9500</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="rollerball" data-color="green" data-popularity="200" data-price-val="90">
+                    <div class="product-badge sale">10% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Pen+11" alt="Lexi Roller Pen">
+                    <div class="product-info">
+                        <span class="product-brand">Lexi</span>
+                        <h4 class="product-title">Roller Pen Blue Ink</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹90</span><span class="old-price">₹100</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="ballpoint" data-color="black" data-popularity="150" data-price-val="30">
+                    <img src="https://via.placeholder.com/250x200?text=Pen+12" alt="Pencil & Eraser Set">
+                    <div class="product-info">
+                        <span class="product-brand">Natraj</span>
+                        <h4 class="product-title">Pencil & Eraser Set</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹30</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="/pens.html" class="active">1</a>
+                <a href="/notebooks.html">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+
+    const productGrid = document.querySelector('.product-grid');
+    const productCards = Array.from(document.querySelectorAll('.product-card'));
+    const sortSelect = document.getElementById('sort');
+    const applyFilterBtn = document.querySelector('.apply-filter-btn');
+    const filterForm = document.getElementById('filter-form');
+    const sidebar = document.querySelector('.sidebar-filter');
+    const filterTitle = document.querySelector('.filter-title');
+
+    // --- 0. Data Initialization ---
+    // Extract data once from the DOM
+    const productsData = productCards.map(card => {
+        return {
+            element: card,
+            // Get price from the data attribute for accurate numerical comparison
+            price: parseFloat(card.dataset.priceVal), 
+            type: card.dataset.type,        
+            color: card.dataset.color,      
+            popularity: parseInt(card.dataset.popularity || 0) 
+        };
+    });
+
+    // --- 1. Filter Logic Core Function ---
+    const applyFiltersAndSort = () => {
+        
+        // --- A. Collect Filter Criteria ---
+        const checkedTypes = Array.from(filterForm.querySelectorAll('input[type="checkbox"]:checked'))
+            .map(input => input.value); 
+            
+        const selectedPriceRange = filterForm.querySelector('input[name="price"]:checked').value;
+        
+        const selectedColorSwatch = filterForm.querySelector('.color-swatch.active');
+        const selectedColor = selectedColorSwatch ? selectedColorSwatch.title : 'all';
+
+
+        // --- B. Filtering Process ---
+        let filteredProducts = productsData.filter(product => {
+            
+            // 1. Type Filtering (If no types are selected, all types pass)
+            const passesType = checkedTypes.length === 0 || checkedTypes.includes(product.type);
+            
+            // 2. Price Filtering
+            let passesPrice = true;
+            if (selectedPriceRange !== 'all') {
+                const [minStr, maxStr] = selectedPriceRange.split('-');
+                const min = parseFloat(minStr);
+                // Use a very high number for max if it's 'infinity' (e.g., 500+)
+                const max = maxStr === 'infinity' ? Infinity : parseFloat(maxStr);
+                
+                passesPrice = product.price >= min && product.price <= max;
+            }
+
+            // 3. Color Filtering
+            const passesColor = selectedColor === 'all' || product.color === selectedColor;
+            
+            return passesType && passesPrice && passesColor;
+        });
+
+
+        // --- C. Sorting Process ---
+        const sortBy = sortSelect.value;
+        
+        filteredProducts.sort((a, b) => {
+            if (sortBy === 'low-price') {
+                return a.price - b.price;
+            } else if (sortBy === 'high-price') {
+                return b.price - a.price;
+            } else if (sortBy === 'popular') {
+                return b.popularity - a.popularity; // Descending for popularity
+            }
+            return 0;
+        });
+
+        // --- D. Update DOM (Show/Hide products and Update Count) ---
+        productGrid.innerHTML = ''; // Clear the current grid
+        const visibleCount = filteredProducts.length;
+
+        // Append the sorted, filtered products back to the grid
+        filteredProducts.forEach(product => {
+            // Re-append the original element to maintain the sorted order
+            productGrid.appendChild(product.element); 
+            // Ensure visibility (though filtering already handles this)
+            product.element.style.display = 'block';
+        });
+
+        // Hide non-matching products that were not appended
+        productsData.forEach(product => {
+             if (!filteredProducts.includes(product)) {
+                product.element.style.display = 'none';
+             }
+        });
+
+        // Update Button Text
+        applyFilterBtn.textContent = `Search (${visibleCount} Results)`;
+        applyFilterBtn.style.backgroundColor = '#28a745';
+        
+        // Console feedback for high-level debugging
+        console.log(`Showing ${visibleCount} products. Sorted by ${sortBy}.`);
+    };
+
+    // --- 2. Event Listeners Setup ---
+    
+    // a) Run filters on 'Apply' button submission
+    filterForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        applyFilterBtn.textContent = 'Filtering...';
+        applyFilterBtn.style.backgroundColor = '#4a90e2';
+        setTimeout(applyFiltersAndSort, 500); 
+    });
+
+    // b) Re-sort whenever the sort dropdown changes
+    sortSelect.addEventListener('change', applyFiltersAndSort); 
+    
+    // c) Color Swatch Active State and prepare for filter
+    document.querySelectorAll('.color-swatch').forEach(swatch => {
+        swatch.addEventListener('click', () => {
+            // Remove 'active' from all
+            document.querySelectorAll('.color-swatch').forEach(s => s.classList.remove('active'));
+            // Add 'active' to the clicked swatch
+            swatch.classList.add('active');
+            
+            // Re-run filter automatically after color change for instant feedback (optional)
+            // applyFiltersAndSort(); 
+        });
+    });
+
+    // d) Sidebar Toggle for Mobile (using CSS class)
+    filterTitle.addEventListener('click', () => {
+        if (window.innerWidth < 992) {
+            sidebar.classList.toggle('active');
+        }
+    });
+
+    // Run filters once on load to establish the initial sorted order (Popularity)
+    applyFiltersAndSort();
+});
+    </script> 
+</body>
+</html>

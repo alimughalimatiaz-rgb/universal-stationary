@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Login & Signup</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        /* Global Reset and Body Style */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #3498db, #8e44ad); /* Gradient Background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden; 
+        }
+        
+        /* Main Container for Forms and Sliding Panel */
+        .container {
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
+            position: relative;
+            overflow: hidden;
+            width: 800px; 
+            max-width: 90%;
+            min-height: 500px;
+        }
+
+        /* Form Container (Login and Signup) */
+        .form-container {
+            position: absolute;
+            top: 0;
+            height: 100%;
+            transition: all 0.6s ease-in-out;
+        }
+        
+        .sign-up-container {
+            left: 0;
+            width: 50%;
+            opacity: 0;
+            z-index: 1;
+        }
+
+        .sign-in-container {
+            left: 0;
+            width: 50%;
+            z-index: 2;
+        }
+
+        /* Form Styling */
+        form {
+            background-color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 0 40px;
+            height: 100%;
+            text-align: center;
+        }
+
+        form h1 {
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        /* Social Login Container */
+        .social-container {
+            margin: 20px 0;
+        }
+        .social-container a {
+            border: 1px solid #ddd;
+            border-radius: 50%;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 5px;
+            height: 40px;
+            width: 40px;
+            color: #34495e;
+            transition: all 0.3s;
+            cursor: pointer; 
+        }
+        .social-container a:hover {
+            background-color: #f1f1f1;
+        }
+
+        /* Input Styling */
+        input {
+            background-color: #eee;
+            border: none;
+            padding: 12px 15px;
+            margin: 8px 0;
+            width: 100%;
+            border-radius: 8px;
+            font-size: 0.9em;
+        }
+        
+        /* Button Styling */
+        button {
+            border-radius: 20px;
+            border: 1px solid #8e44ad;
+            background-color: #8e44ad;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 12px 45px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: transform 80ms ease-in;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        /* Ghost Button for Panel */
+        .ghost {
+            background-color: transparent;
+            border-color: #ffffff;
+            color: #ffffff;
+        }
+
+        /* Overlay Panel (The Sliding Part) */
+        .overlay-container {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 50%;
+            height: 100%;
+            overflow: hidden;
+            transition: transform 0.6s ease-in-out;
+            z-index: 100;
+        }
+
+        .overlay {
+            background: #8e44ad;
+            background: linear-gradient(to right, #3498db, #8e44ad);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: 0 0;
+            color: #ffffff;
+            position: relative;
+            left: -100%;
+            height: 100%;
+            width: 200%;
+            transform: translateX(0);
+            transition: transform 0.6s ease-in-out;
+        }
+
+        .overlay-panel {
+            position: absolute;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 0 40px;
+            text-align: center;
+            top: 0;
+            height: 100%;
+            width: 50%;
+            transform: translateX(0);
+            transition: transform 0.6s ease-in-out;
+        }
+
+        .overlay-left {
+            transform: translateX(-20%);
+        }
+
+        .overlay-right {
+            right: 0;
+            transform: translateX(0);
+        }
+
+        .overlay-panel h1 {
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .overlay-panel p {
+            font-size: 14px;
+            font-weight: 300;
+            line-height: 20px;
+            letter-spacing: 0.5px;
+            margin: 10px 0 20px;
+        }
+
+        /* --- MAGIC HAPPENS HERE: CONTAINER CLASSES FOR SLIDING --- */
+
+        .container.right-panel-active .sign-in-container {
+            transform: translateX(100%);
+        }
+
+        .container.right-panel-active .sign-up-container {
+            transform: translateX(100%);
+            opacity: 1;
+            z-index: 5;
+            animation: show 0.6s;
+        }
+
+        @keyframes show {
+            0%, 49.99% {
+                opacity: 0;
+                z-index: 1;
+            }
+            50%, 100% {
+                opacity: 1;
+                z-index: 5;
+            }
+        }
+
+        .container.right-panel-active .overlay-container {
+            transform: translateX(-100%);
+        }
+
+        .container.right-panel-active .overlay {
+            transform: translateX(50%);
+        }
+
+        .container.right-panel-active .overlay-left {
+            transform: translateX(0);
+        }
+
+        .container.right-panel-active .overlay-right {
+            transform: translateX(20%);
+        }
+        
+        /* Simple Validation Error Styling */
+        .error-message {
+            color: #e74c3c;
+            font-size: 0.8em;
+            margin-top: 5px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container" id="container">
+    
+    <div class="form-container sign-up-container">
+        <form id="signup-form">
+            <h1>Create Account</h1>
+            <div class="social-container">
+                <a href="#" class="social-login" data-platform="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-login" data-platform="Google"><i class="fab fa-google-plus-g"></i></a>
+                <a href="#" class="social-login" data-platform="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <span>or use your email for registration</span>
+            <input type="text" id="signup-name" placeholder="Name" value="Demo User" required />
+            <input type="email" id="signup-email" placeholder="Email" value="new.user@example.com" required />
+            <input type="password" id="signup-password" placeholder="Password" value="newpassword" required />
+            <p class="error-message" id="signup-error-msg">Please fill all fields correctly.</p>
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+
+    <div class="form-container sign-in-container">
+        <form id="signin-form">
+            <h1>Sign in</h1>
+            <div class="social-container">
+                <a href="#" class="social-login" data-platform="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-login" data-platform="Google"><i class="fab fa-google-plus-g"></i></a>
+                <a href="#" class="social-login" data-platform="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <span>or use your account</span>
+            <input type="email" id="signin-email" placeholder="Email" value="test@example.com" required />
+            <input type="password" id="signin-password" placeholder="Password" value="password123" required />
+            <a href="#" style="color: #3498db; font-size: 0.9em; margin-top: 10px;">Forgot your password?</a>
+            <p class="error-message" id="signin-error-msg">Invalid email or password.</p>
+            <button type="submit">Sign In</button>
+        </form>
+    </div>
+
+    <div class="overlay-container">
+        <div class="overlay">
+            
+            <div class="overlay-panel overlay-left">
+                <h1>Welcome Back!</h1>
+                <p>To keep connected with us please login with your personal info</p>
+                <button class="ghost" id="signIn">Sign In</button>
+            </div>
+            
+            <div class="overlay-panel overlay-right">
+                <h1>Hello, Friend!</h1>
+                <p>Enter your personal details and start journey with us</p>
+                <button class="ghost" id="signUp">Sign Up</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const signUpButton = document.getElementById('signUp');
+    const signInButton = document.getElementById('signIn');
+    const container = document.getElementById('container');
+    const signInForm = document.getElementById('signin-form');
+    const signUpForm = document.getElementById('signup-form');
+    const socialLoginButtons = document.querySelectorAll('.social-login');
+
+    // Function to handle successful login and redirect
+    const handleLoginSuccess = (method) => {
+        // Remove the alert for a smoother transition, 
+        // but for demo purpose, a small delay helps to see the success.
+        console.log(`Login Successful via ${method}! Redirecting...`);
+        
+        // **DIRECT REDIRECT TO INDEX.HTML**
+        setTimeout(() => {
+            window.location.href = 'index(1).html'; 
+        }, 500); // 0.5 second delay
+    };
+
+    // --- ANIMATION LOGIC (Switching between panels) ---
+    signUpButton.addEventListener('click', () => {
+        container.classList.add("right-panel-active");
+        document.getElementById('signin-error-msg').style.display = 'none';
+    });
+
+    signInButton.addEventListener('click', () => {
+        container.classList.remove("right-panel-active");
+        document.getElementById('signup-error-msg').style.display = 'none';
+    });
+
+    // --- SOCIAL LOGIN SIMULATION (Acceptance and Redirection) ---
+    socialLoginButtons.forEach(button => {
+        button.addEventListener('click', (e) => {
+            e.preventDefault();
+            const platform = button.getAttribute('data-platform');
+            
+            alert(`
+                You clicked: ${platform} Login!
+                
+                (In a real application, a pop-up window would appear here.)
+                
+                SIMULATION SUCCESSFUL: Redirecting...
+            `);
+            
+            handleLoginSuccess(platform + ' (Social)');
+        });
+    });
+
+
+    // --- EMAIL/PASSWORD SUBMISSION (Acceptance and Redirection) ---
+    
+    // Login Simulation
+    signInForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = document.getElementById('signin-email').value;
+        const password = document.getElementById('signin-password').value;
+        const errorMsg = document.getElementById('signin-error-msg');
+        
+        if (!email || !password) {
+            errorMsg.textContent = "Please enter both email and password.";
+            errorMsg.style.display = 'block';
+            return;
+        }
+
+        // High-Level Simulation: Check for the pre-filled 'correct' user
+        if (email === "test@example.com" && password === "password123") {
+            errorMsg.style.display = 'none';
+            handleLoginSuccess('Email/Password');
+        } else {
+            // Failure Simulation
+            errorMsg.textContent = "Invalid email or password. (Hint: test@example.com / password123)";
+            errorMsg.style.display = 'block';
+        }
+    });
+
+    // Signup Simulation
+    signUpForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('signup-name').value;
+        const email = document.getElementById('signup-email').value;
+        const password = document.getElementById('signup-password').value;
+        const errorMsg = document.getElementById('signup-error-msg');
+        
+        if (!name || !email || !password || password.length < 6) {
+            errorMsg.textContent = "Please fill all fields. Password must be at least 6 characters.";
+            errorMsg.style.display = 'block';
+            return;
+        }
+
+        // High-Level Simulation: Assume successful registration
+        errorMsg.style.display = 'none';
+        
+        alert(`Account created for ${name}! Please sign in now.`);
+        
+        // Move to the sign-in panel after successful signup
+        container.classList.remove("right-panel-active");
+        signUpForm.reset();
+        
+        // Pre-fill the email for the user to easily sign in
+        document.getElementById('signin-email').value = email;
+    });
+
+</script>
+</body>
+</html>

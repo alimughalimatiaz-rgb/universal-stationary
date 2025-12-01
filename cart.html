@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Cart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/styles copy.css"> 
+    <link rel="stylesheet" href="cart_wishlist.css"> 
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar" role="navigation"> 
+            <a href="index.html" class="navbar-brand">Elegance Stationery</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+            <div class="nav-container" id="navContainer">
+                 <ul class="nav-links">
+                    <li class="nav-item"><a href="index.html">Home</a></li>
+                    <li class="nav-item"><a href="#">New Arrivals</a></li>
+                </ul>
+                <div class="navbar-utility">
+                    <div class="action-icons">
+                        <a href="wishlist.html" class="icon-link" aria-label="Wishlist items"><i class="far fa-heart" aria-hidden="true"></i> <span class="badge" id="wishlistBadge">0</span></a> 
+                        <a href="cart.html" class="icon-link" aria-label="Shopping Cart items"><i class="fas fa-shopping-cart" aria-hidden="true"></i> <span class="badge" id="cartBadge">0</span></a> 
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="page-container">
+        <h1><i class="fas fa-shopping-cart"></i> Your Shopping Cart</h1>
+        
+        <div class="cart-layout">
+            <div class="cart-items" id="cartItemsContainer">
+                </div>
+            
+            <div class="cart-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-line">
+                    <span>Subtotal:</span>
+                    <span id="cartSubtotal">₹0</span>
+                </div>
+                <div class="summary-line">
+                    <span>Shipping:</span>
+                    <span id="cartShipping">₹0</span>
+                </div>
+                <div class="summary-line total">
+                    <span>Grand Total:</span>
+                    <span id="cartGrandTotal">₹0</span>
+                </div>
+                
+                <a href="checkout.html" class="checkout-btn" id="checkoutBtnLink">Proceed to Checkout</a>
+            </div>
+        </div>
+        
+        <div id="emptyCartMessage" class="empty-message" style="display: none;">
+            Your cart is empty. <a href="index.html">Start Shopping!</a>
+        </div>
+        
+    </main>
+
+    <script src="/script copy.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navToggle = document.getElementById('navToggle');
+            const navContainer = document.getElementById('navContainer');
+            if (navToggle && navContainer) {
+                navToggle.addEventListener('click', () => {
+                    navContainer.classList.toggle('active');
+                });
+            }
+            updateNavbarBadges();
+            renderCartPage(); 
+        });
+    </script>
+</body>
+</html>

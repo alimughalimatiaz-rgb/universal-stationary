@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Universal Stationary</title>
+
+  <!-- Google Fonts, jQuery, and Lottie -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.7.4/lottie.min.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Floating background shapes */
+    .shape {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.15;
+      animation: float 10s ease-in-out infinite;
+      z-index: 0;
+    }
+
+    .shape.blue { background: #2196f3; width: 180px; height: 180px; top: 10%; left: -60px; }
+    .shape.lightblue { background: #64b5f6; width: 250px; height: 250px; bottom: 15%; right: -80px; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-30px); }
+    }
+
+    /* Main Container */
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      justify-content: center;
+      margin: 60px auto;
+      width: 90%;
+      max-width: 1100px;
+      border-radius: 25px;
+      background: #f7f9fc;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+      overflow: hidden;
+      position: relative;
+      z-index: 1;
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    .left-panel {
+      flex: 1;
+      min-width: 350px;
+      background: linear-gradient(135deg, #2196f3, #1565c0);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 50px;
+      animation: slideInLeft 1.2s ease;
+    }
+
+    #lottie-animation {
+      width: 280px;
+      height: 280px;
+    }
+
+    .left-panel h2 {
+      font-size: 30px;
+      font-weight: 600;
+      margin-top: 15px;
+    }
+
+    .left-panel p {
+      font-size: 16px;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    .right-panel {
+      flex: 1;
+      min-width: 350px;
+      background: #fff;
+      padding: 60px 50px;
+      animation: slideInRight 1.2s ease;
+    }
+
+    h3 {
+      font-size: 24px;
+      color: #1976d2;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #2196f3;
+      box-shadow: 0 0 10px rgba(33,150,243,0.3);
+      transform: translateY(-3px);
+    }
+
+    button {
+      background: #2196f3;
+      color: #fff;
+      border: none;
+      padding: 15px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: #1565c0;
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(33,150,243,0.4);
+    }
+
+    /* Popup */
+    .popup {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.4s;
+      z-index: 999;
+    }
+
+    .popup.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .popup-content {
+      background: #fff;
+      border-radius: 20px;
+      padding: 50px 40px;
+      text-align: center;
+      width: 380px;
+      animation: popIn 0.5s ease;
+    }
+
+    .popup-content h3 {
+      color: #2196f3;
+      font-size: 24px;
+      margin-top: 15px;
+    }
+
+    .popup-content p {
+      color: #555;
+      margin-top: 10px;
+    }
+
+    .popup-content button {
+      margin-top: 25px;
+      background: #2196f3;
+      border: none;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .popup-content button:hover {
+      background: #1565c0;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-60px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes slideInRight {
+      from { opacity: 0; transform: translateX(60px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes popIn {
+      from { transform: scale(0.6); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+      .contact-container { flex-direction: column; }
+      .left-panel { padding: 40px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shape blue"></div>
+  <div class="shape lightblue"></div>
+
+  <div class="contact-container">
+    <div class="left-panel">
+      <div id="lottie-animation"></div>
+      <h2>Get in Touch</h2>
+      <p>We’d love to hear from you. Let’s make something great together!</p>
+    </div>
+
+    <div class="right-panel">
+      <h3>Contact Form</h3>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Popup -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <div id="popupLottie" style="width:120px;height:120px;margin:auto;"></div>
+      <h3>Message Sent!</h3>
+      <p>Thank you for contacting Universal Stationary.</p>
+      <button id="okBtn">OK</button>
+    </div>
+  </div>
+
+  <script>
+    // Load main Lottie animation
+    lottie.loadAnimation({
+      container: document.getElementById("lottie-animation"),
+      renderer: "svg",
+      loop: true,
+      autoplay: true,
+      path: "https://assets2.lottiefiles.com/packages/lf20_t24tpvcu.json"
+    });
+
+    // Load popup success animation
+    const popupAnim = lottie.loadAnimation({
+      container: document.getElementById("popupLottie"),
+      renderer: "svg",
+      loop: false,
+      autoplay: false,
+      path: "https://assets2.lottiefiles.com/packages/lf20_jbrw3hcz.json"
+    });
+
+    // Form submission
+    $(document).ready(function(){
+      $("#contactForm").submit(function(e){
+        e.preventDefault();
+
+        const user = {
+          name: $("#name").val(),
+          email: $("#email").val(),
+          message: $("#message").val()
+        };
+
+        let all = JSON.parse(localStorage.getItem("contacts")) || [];
+        all.push(user);
+        localStorage.setItem("contacts", JSON.stringify(all));
+
+        $("#popup").addClass("active");
+        popupAnim.play();
+        $("#contactForm")[0].reset();
+
+        $("#okBtn").click(function(){
+          $("#popup").removeClass("active");
+          window.location.href = "index(1).html"; // Redirect
+        });
+      });
+    });
+  </script>
+</body>
+</html>

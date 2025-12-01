@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Office Tools & Essentials - Small Gadgets</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>✂️ Office Tools & Essentials</h2>
+            <p>Your daily productivity partners: scissors, cutters, measuring tools, and fasteners. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-toolbox"></i> Tool Function</h4>
+                    <label><input type="checkbox" value="cutting"> Cutting Tools (Scissors, Cutters)</label>
+                    <label><input type="checkbox" value="measuring"> Measuring Tools (Rulers, Scales)</label>
+                    <label><input type="checkbox" value="fastener"> Fasteners (Clips, Pins, Bands)</label>
+                    <label><input type="checkbox" value="correction"> Correction/Adhesive (Glue, Erasers)</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-99"> Under ₹100</label>
+                    <label><input type="radio" name="price" value="100-299"> ₹100 - ₹299</label>
+                    <label><input type="radio" name="price" value="300-infinity"> ₹300+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-flask"></i> Main Material</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all"></span>
+                        <span class="color-swatch metal" title="metal" style="background-color: #A9A9A9;"></span>
+                        <span class="color-swatch plastic" title="plastic" style="background-color: #5d9cec;"></span>
+                        <span class="color-swatch white" title="white"></span>
+                        <span class="color-swatch yellow" title="yellow"></span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="cutting" data-color="plastic" data-popularity="980" data-price-val="150">
+                    <div class="product-badge best-seller">Office Essential</div>
+                    <img src="https://via.placeholder.com/250x200?text=Safety+Scissors" alt="Safety Scissors">
+                    <div class="product-info">
+                        <span class="product-brand">Faber-Castell</span>
+                        <h4 class="product-title">Large Handle Safety Scissors (8-inch)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹150</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="fastener" data-color="metal" data-popularity="800" data-price-val="70">
+                    <div class="product-badge new-arrival">Bulk Pack</div>
+                    <img src="https://via.placeholder.com/250x200?text=Paper+Clips" alt="Paper Clips">
+                    <div class="product-info">
+                        <span class="product-brand">Solo</span>
+                        <h4 class="product-title">Metal Paper Clips (100 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹70</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="measuring" data-color="plastic" data-popularity="1000" data-price-val="99">
+                    <img src="https://via.placeholder.com/250x200?text=30cm+Scale" alt="30cm Plastic Scale">
+                    <div class="product-info">
+                        <span class="product-brand">Camel</span>
+                        <h4 class="product-title">30 cm Clear Plastic Scale/Ruler</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹99</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="correction" data-color="white" data-popularity="600" data-price-val="450">
+                    <div class="product-badge limited-stock">Pro Grade</div>
+                    <img src="https://via.placeholder.com/250x200?text=Correction+Tape" alt="Correction Tape">
+                    <div class="product-info">
+                        <span class="product-brand">Tipp-Ex</span>
+                        <h4 class="product-title">Mini Pocket Mouse Correction Tape (Pack of 3)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹450</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="cutting" data-color="metal" data-popularity="750" data-price-val="120">
+                    <img src="https://via.placeholder.com/250x200?text=Box+Cutter" alt="Box Cutter Knife">
+                    <div class="product-info">
+                        <span class="product-brand">Stanley</span>
+                        <h4 class="product-title">Retractable Utility Box Cutter Knife</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹120</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="fastener" data-color="yellow" data-popularity="850" data-price-val="199">
+                    <div class="product-badge sale">SALE 15% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Binder+Clips" alt="Binder Clips">
+                    <div class="product-info">
+                        <span class="product-brand">Maped</span>
+                        <h4 class="product-title">Assorted Color Binder Clips (Set of 12)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹199</span><span class="old-price">₹235</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="correction" data-color="white" data-popularity="990" data-price-val="350">
+                    <img src="https://via.placeholder.com/250x200?text=Fevicol+Glue" alt="Fevicol MR Glue">
+                    <div class="product-info">
+                        <span class="product-brand">Fevicol</span>
+                        <h4 class="product-title">MR Craft Glue (500g Bottle)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="measuring" data-color="metal" data-popularity="450" data-price-val="299">
+                    <img src="https://via.placeholder.com/250x200?text=Metal+Ruler" alt="Metal Ruler">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">12-Inch Stainless Steel Ruler with Cork Back</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="cutting" data-color="plastic" data-popularity="900" data-price-val="220">
+                    <div class="product-badge best-seller">Value Pack</div>
+                    <img src="https://via.placeholder.com/250x200?text=Hobby+Knife" alt="Precision Hobby Knife">
+                    <div class="product-info">
+                        <span class="product-brand">X-Acto</span>
+                        <h4 class="product-title">Precision Hobby Knife with Safety Cap</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹220</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="correction" data-color="yellow" data-popularity="950" data-price-val="120">
+                    <img src="https://via.placeholder.com/250x200?text=Eraser+Pack" alt="Eraser Pack">
+                    <div class="product-info">
+                        <span class="product-brand">Apsara</span>
+                        <h4 class="product-title">Non-Dust Eraser (Pack of 20)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹120</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="fastener" data-color="yellow" data-popularity="200" data-price-val="320">
+                    <div class="product-badge sale">30% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Rubber+Bands" alt="Rubber Bands">
+                    <div class="product-info">
+                        <span class="product-brand">Amazon Basics</span>
+                        <h4 class="product-title">Heavy Duty Rubber Bands (Large, 1lb Pack)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹320</span><span class="old-price">₹460</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="measuring" data-color="plastic" data-popularity="150" data-price-val="170">
+                    <img src="https://via.placeholder.com/250x200?text=Geometry+Set" alt="Geometry Box Set">
+                    <div class="product-info">
+                        <span class="product-brand">Natraj</span>
+                        <h4 class="product-title">Standard Geometry Box Set (10 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹170</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

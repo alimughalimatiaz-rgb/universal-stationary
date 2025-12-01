@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Step 3: Review and Place Order</title>
+    <link rel="stylesheet" href="/styles copy.css"> 
+    <link rel="stylesheet" href="cart_wishlist.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="page-container">
+        <h1>Checkout - 3. Review & Place Order</h1>
+        
+        <div class="steps-progress">
+            <div class="step active">Shipping</div>
+            <div class="step active">Payment</div>
+            <div class="step active">Review</div>
+        </div>
+
+        <div class="checkout-layout">
+            
+            <div class="checkout-form-container">
+                <h2>Confirm Details</h2>
+
+                <div class="review-details">
+                    <h3>Shipping Address <a href="shipping.html" style="float: right; font-size: 0.8em; color: var(--highlight-color); text-decoration: none;">(Edit)</a></h3>
+                    <p><strong>Name:</strong> John Doe</p>
+                    <p><strong>Address:</strong> 123 Main Street, Phase V, Near City Center</p>
+                    <p><strong>City/Zip:</strong> Karachi, 75500, Pakistan</p>
+                    <p><strong>Contact:</strong> 0300-1234567 | john.doe@example.com</p>
+                </div>
+                
+                <div class="review-details">
+                    <h3>Payment Method <a href="payment.html" style="float: right; font-size: 0.8em; color: var(--highlight-color); text-decoration: none;">(Edit)</a></h3>
+                    <p><strong>Method:</strong> Cash On Delivery (COD)</p>
+                    <p style="color: #555; font-size: 0.9em;">Payment will be collected upon delivery of the order.</p>
+                </div>
+
+                <div class="review-details">
+                    <h3>Order Items</h3>
+                    <div class="review-items-list">
+                        <div class="review-item">
+                            <span>Blue Denim Jacket (x1)</span>
+                            <span>$49.99</span>
+                        </div>
+                        <div class="review-item">
+                            <span>Cotton T-Shirt (x2)</span>
+                            <span>$19.98</span>
+                        </div>
+                         <div class="review-item">
+                            <span>Premium Running Shoes (x1)</span>
+                            <span>$79.99</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-buttons-flex">
+                    <a href="payment.html" class="secondary-btn">← Back to Payment</a>
+                    <button type="submit" class="place-order-btn primary-btn">PLACE ORDER NOW</button>
+                </div>
+            </div>
+
+            <div class="checkout-summary">
+                <h2>Order Summary</h2>
+                <div id="checkoutSummaryItems" style="margin-top: 15px;">
+                    <div class="summary-item"><span>Jacket (x1):</span> <span>$49.99</span></div>
+                    <div class="summary-item"><span>T-Shirt (x2):</span> <span>$19.98</span></div>
+                    <div class="summary-item"><span>Shoes (x1):</span> <span>$79.99</span></div>
+                </div>
+                
+                <div class="summary-line"><span>Subtotal:</span> <span>$149.96</span></div>
+                <div class="summary-line"><span>Shipping:</span> <span>$5.00</span></div>
+                <div class="summary-line total"><span>Order Total:</span> <span>$154.96</span></div>
+                <p class="security-note">Secure checkout. By placing the order, you agree to the terms.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

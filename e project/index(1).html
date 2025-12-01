@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Universal Stationary</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles copy.css">
+  <link rel="stylesheet" href="/images/logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    body {
+      background: #f8faff;
+    }
+    
+   
+  </style>
+</head>
+<body>
+
+  
+
+    <header class="main-header">
+        <nav class="navbar" role="navigation"> 
+            
+            <a href="index(1).html" class="navbar-brand"></a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+
+            <div class="nav-container" id="navContainer">
+                <ul class="nav-links">
+                    <li class="nav-item"><a href="index(1).html">Home</a></li>
+                    
+                    <li class="nav-item dropdown" role="menu">
+                        <a href="#" aria-haspopup="true" aria-expanded="false" class="dropdown-link">
+                            Categories <i class="fas fa-caret-down" aria-hidden="true"></i>
+                        </a>
+                        <div class="dropdown-menu" role="menu">
+                            <a href="#">Notebooks & Journals</a>
+                            <a href="#">Pens & Markers</a>
+                            <a href="#">Art Supplies</a>
+                        </div>
+                    </li>
+                    
+                    <li class="nav-item"><a href="/about.html">aboutus</a></li>
+                    <li class="nav-item"><a href="/contact.html">contact</a></li>
+                </ul>
+
+                <div class="navbar-utility">
+                    <form class="search-form" role="search">
+                        <input type="text" placeholder="Search..." class="search-input" aria-label="Search products">
+                        <button type="submit" class="search-btn" aria-label="Submit search"><i class="fas fa-search" aria-hidden="true"></i></button>
+                    </form>
+
+                    <div class="action-icons">
+                        <a href="wishlist.html" class="icon-link" aria-label="Wishlist items"><i class="far fa-heart" aria-hidden="true"></i> <span class="badge" id="wishlistBadge" aria-live="polite">0</span></a> 
+                        <a href="cart.html" class="icon-link" aria-label="Shopping Cart items"><i class="fas fa-shopping-cart" aria-hidden="true"></i> <span class="badge" id="cartBadge" aria-live="polite">0</span></a> 
+                        <a href="/auth.html" class="icon-link" aria-label="User Account"><i class="fas fa-user" aria-hidden="true"></i></a> 
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+   
+
+
+
+
+
+
+<!-- 🔹 KEEPING YOUR EXISTING SITE CONTENT BELOW -->
+
+  <!-- Slider Section -->
+  <div class="slider-container">
+  <!-- 10 Slides -->
+  <div class="slide active" style="background-image:url('https://picsum.photos/id/1011/1200/450');">
+    <div class="slide-content">Premium Pens Collection</div>
+  </div>
+  <div class="slide" style="background-image:url('https://picsum.photos/id/1012/1200/450');">
+    <div class="slide-content">Back to School Sale</div>
+  </div>
+  <div class="slide" style="background-image:url('https://picsum.photos/id/1013/1200/450');">
+    <div class="slide-content">Notebooks & Journals</div>
+  </div>
+  <div class="slide" style="background-image:url('https://picsum.photos/id/1015/1200/450');">
+    <div class="slide-content">Art & Craft Supplies</div>
+  </div>
+  <div class="slide" style="background-image:url('https://picsum.photos/id/1016/1200/450');">
+    <div class="slide-content">Stationery Essentials</div>
+  </div>
+  <div class="slide" style="background-image:url('https://picsum.photos/id/1020/1200/450');">
+    <div class="slide-content">Colorful Markers</div>
+  </div>
+  <div class="slide" style="background-image:url('https://picsum.photos/id/1024/1200/450');">
+    <div class="slide-content">Premium Notebooks</div>
+  </div>
+  <div class="slide" style="background-image:url('https://picsum.photos/id/1027/1200/450');">
+    <div class="slide-content">School Supplies</div>
+  </div>
+  <div class="slide" style="background-image:url('https://picsum.photos/id/1033/1200/450');">
+    <div class="slide-content">Art Pencils & Sketches</div>
+  </div>
+  <div class="slide" style="background-image:url('https://picsum.photos/id/1035/1200/450');">
+    <div class="slide-content">Desk Organizers</div>
+  </div>
+
+  <!-- Navigation -->
+  <div class="prev" onclick="prevSlide()">&#10094;</div>
+  <div class="next" onclick="nextSlide()">&#10095;</div>
+
+  <!-- Dots -->
+  <div class="dots">
+    <span class="dot active" onclick="currentSlide(0)"></span>
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+    <span class="dot" onclick="currentSlide(4)"></span>
+    <span class="dot" onclick="currentSlide(5)"></span>
+    <span class="dot" onclick="currentSlide(6)"></span>
+    <span class="dot" onclick="currentSlide(7)"></span>
+    <span class="dot" onclick="currentSlide(8)"></span>
+    <span class="dot" onclick="currentSlide(9)"></span>
+  </div>
+</div>
+
+
+
+
+
+
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="about-container">
+      <div class="about-image">
+        <img src="./images/banner8.jpg" alt="Universal Stationary Office">
+      </div>
+      <div class="about-content">
+        <h2>Why Choose <span>Universal Stationary</span>?</h2>
+        <p>
+          At <strong>Universal Stationary</strong>, we believe great ideas deserve the finest tools. 
+          From premium pens and creative art supplies to professional office essentials, 
+          we provide everything you need to write, draw, and work with excellence.
+        </p>
+        <p>
+          Our mission is to combine quality, design, and affordability — empowering students, 
+          artists, and professionals to achieve more every day.
+        </p>
+        <button>Learn More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories-section">
+    <h2 class="section-title">Our <span>Categories</span></h2>
+    <p class="section-subtitle">Explore our wide range of stationery essentials — perfectly designed for school, office, and creativity.</p>
+
+    <div class="categories-container">
+    <!-- 20 Linked Boxes -->
+    <a href="pens.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png" alt="Pens">
+      <h3>Pens & Writing</h3>
+    </a>
+    <a href="notebooks.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/2910/2910768.png" alt="Notebooks">
+      <h3>Notebooks</h3>
+    </a>
+    <a href="paper.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/3050/3050120.png" alt="Paper">
+      <h3>Paper Products</h3>
+    </a>
+    <a href="folders.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/3270/3270768.png" alt="Folders">
+      <h3>Files & Folders</h3>
+    </a>
+    <a href="markers.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/2005/2005910.png" alt="Markers">
+      <h3>Markers & Highlighters</h3>
+    </a>
+    <a href="art-supplies.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/2268/2268965.png" alt="Art Supplies">
+      <h3>Art Supplies</h3>
+    </a>
+    <a href="desk-items.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/3846/3846829.png" alt="Desk Items">
+      <h3>Desk Accessories</h3>
+    </a>
+    <a href="sticky-notes.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/3595/3595455.png" alt="Sticky Notes">
+      <h3>Sticky Notes</h3>
+    </a>
+    <a href="planners.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/3097/3097003.png" alt="Planners">
+      <h3>Planners</h3>
+    </a>
+    <a href="office-tools.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/1067/1067566.png" alt="Office Tools">
+      <h3>Office Tools</h3>
+    </a>
+    <a href="binders.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/1651/1651323.png" alt="Binders">
+      <h3>Binders</h3>
+    </a>
+    <a href="staplers.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/566/566294.png" alt="Staplers">
+      <h3>Staplers & Pins</h3>
+    </a>
+    <a href="scissors.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/3229/3229930.png" alt="Scissors">
+      <h3>Scissors</h3>
+    </a>
+    <a href="color-pencils.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/1151/1151440.png" alt="Color Pencils">
+      <h3>Color Pencils</h3>
+    </a>
+    <a href="drawing-tools.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/3050/3050115.png" alt="Drawing Tools">
+      <h3>Drawing Tools</h3>
+    </a>
+    <a href="kids.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/5542/5542097.png" alt="Kids Items">
+      <h3>Kids Stationery</h3>
+    </a>
+    <a href="organizers.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/4294/4294550.png" alt="Organizers">
+      <h3>Organizers</h3>
+    </a>
+    <a href="gift-sets.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/1754/1754228.png" alt="Gifts">
+      <h3>Gift Sets</h3>
+    </a>
+    <a href="envelopes.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/5881/5881912.png" alt="Envelopes">
+      <h3>Envelopes</h3>
+    </a>
+    <a href="school-kits.html" class="category-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/4256/4256909.png" alt="School Kits">
+      <h3>School Kits</h3>
+    </a>
+  </div>
+  </section>
+
+  
+
+
+
+
+
+
+
+
+ <main class="product-main">
+        <h2 class="text-center">✨ Top 40 Stationery Items</h2>
+        <div class="product-grid" id="productGrid">
+            </div>
+    </main>
+    <div class="modal-overlay" id="productModal">
+        <div class="product-detail-popup">
+            <button class="close-btn" id="closeModal">&times;</button>
+            <div id="modalContent">
+                </div>
+        </div>
+    </div>
+    <div class="notification-popup" id="notificationPopup">
+        <p id="notificationMessage"></p>
+    </div>
+    <script src="/script copy.js"></script>
+
+
+
+
+
+
+    <main class="product-main">
+        <h2 class="text-center">✨ Top 40 Stationery Items</h2>
+        <div class="product-grid" id="productGrid">
+            </div>
+    </main>
+    <div class="modal-overlay" id="productModal">
+        <div class="product-detail-popup">
+            <button class="close-btn" id="closeModal">&times;</button>
+            <div id="modalContent">
+                </div>
+        </div>
+    </div>
+    <div class="notification-popup" id="notificationPopup">
+        <p id="notificationMessage"></p>
+    </div>
+    <script src="/pens.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+<section class="about-us-section">
+  <div class="about-us-container">
+    <div class="about-us-image">
+      <img src="images/banner4.avif" alt="About Universal Stationery">
+    </div>
+    <div class="about-us-text">
+      <h2>📖 About Us</h2>
+      <p>
+        Welcome to <strong>Universal Stationery</strong> – your one-stop shop for all high-quality stationery products.  
+        We are passionate about providing the best pens, notebooks, art supplies, and school essentials at affordable prices.  
+        Our mission is to make stationery shopping easy, fun, and reliable for everyone, from students to professionals.
+      </p>
+      <p>
+        With years of experience in the stationery market, we prioritize customer satisfaction, fast delivery, and amazing deals.  
+        Join our community and explore a world of creativity and productivity with Universal Stationery.
+      </p>
+      <button>Learn More</button>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="newsletter-section">
+  <div class="newsletter-container">
+    <div class="newsletter-content">
+      <h2>📬 Subscribe for Exclusive Updates!</h2>
+      <p>Get special offers, discounts, and new product alerts straight to your inbox. Stay creative with Universal Stationery!</p>
+
+      <form class="newsletter-form">
+        <div class="input-group">
+          <span class="input-icon">✉️</span>
+          <input type="email" placeholder="Enter your email address" required>
+        </div>
+        <button type="submit">Subscribe</button>
+      </form>
+
+      <!-- Floating Decorative Icons -->
+      <div class="floating-icons">
+        <span class="icon">🖊️</span>
+        <span class="icon">📒</span>
+        <span class="icon">📎</span>
+        <span class="icon">✏️</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="footer-section">
+  <div class="footer-container">
+    
+    <!-- About / Logo -->
+    <div class="footer-about">
+      <h3>Universal Stationery</h3>
+      <p>Your one-stop shop for quality stationery products. Fast delivery, great deals, and 100% satisfaction guaranteed!</p>
+      
+      <!-- Trust Badges -->
+      <div class="footer-trust">
+        <span>✔ Secure Payment</span>
+        <span>✔ 100% Authentic Products</span>
+        <span>✔ Fast Delivery</span>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Featured Products</a></li>
+        <li><a href="#">Offers</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: info@universalstationery.com</p>
+      <p>Phone: +92 300 1234567</p>
+      <p>Address: 123 Stationery Street, Lahore, Pakistan</p>
+    </div>
+
+    <!-- Newsletter Subscribe -->
+    <div class="footer-subscribe">
+      <h4>Subscribe</h4>
+      <p>Get updates, offers & new arrivals directly in your inbox.</p>
+      <form class="subscribe-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="#"><img src="/images/facebook-logo-3.png" alt="Facebook"></a>
+        <a href="#"><img src="/images/insta.jfif" alt="Instagram"></a>
+        <a href="#"><img src="/images/twi.webp" alt="Twitter"></a>
+        <a href="#"><img src="/images/YouTube-LOGO.png" alt="YouTube"></a>
+      </div>
+    </div>
+
+    <!-- Floating Decorative Icons -->
+    <div class="footer-floating-icons">
+      <span class="icon">✏️</span>
+      <span class="icon">🖊️</span>
+      <span class="icon">📒</span>
+      <span class="icon">📎</span>
+    </div>
+
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <!-- Payment Methods -->
+    <div class="footer-payments">
+      <img src="images/Visa-Symbol.png" alt="Visa">
+      <img src="/images//Unconfirmed 700291.crdownload" alt="Mastercard">
+      <img src="images/paypal-logo-transparent-free-png.webp" alt="Paypal">
+      <img src="images/pngtree-cash-on-delivery-order-logo-designs-png-image_6357220.jpg" alt="Cash on Delivery">
+    </div>
+    <p>© 2025 Universal Stationery. All Rights Reserved.</p>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" onclick="window.scrollTo({top:0, behavior:'smooth'})">⬆ Back to Top</button>
+</footer>
+
+
+
+
+
+
+  <script src="script.js"></script>
+
+  <!-- Slider Script -->
+  <script>
+    
+
+
+
+let slides = document.querySelectorAll('.slide');
+let dots = document.querySelectorAll('.dot');
+let currentIndex = 0;
+let slideInterval = setInterval(nextSlide, 4000); // 4 sec per slide
+
+function showSlide(index){
+  slides.forEach((s,i)=>{
+    s.classList.remove('active');
+    dots[i].classList.remove('active');
+    if(i===index){
+      s.classList.add('active');
+      dots[i].classList.add('active');
+    }
+  });
+}
+
+function nextSlide(){
+  currentIndex = (currentIndex + 1) % slides.length;
+  showSlide(currentIndex);
+}
+
+function prevSlide(){
+  currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+  showSlide(currentIndex);
+}
+
+function currentSlide(index){
+  currentIndex = index;
+  showSlide(currentIndex);
+  resetInterval();
+}
+
+function resetInterval(){
+  clearInterval(slideInterval);
+  slideInterval = setInterval(nextSlide, 4000);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+    function toggleMenu() {
+  document.getElementById("mobileMenu").classList.toggle("active");
+}
+
+/* SEARCH WITH LOADING BAR */
+function performSearch(){
+  const input = document.getElementById("searchInput");
+  const bar = document.getElementById("loadingBar");
+  bar.style.width = "0%";
+
+  // Animate loading bar
+  setTimeout(()=>{ bar.style.width = "100%"; }, 50);
+  setTimeout(()=>{ bar.style.width = "0%"; input.value = ""; }, 1550);
+}
+    
+
+
+
+
+
+
+
+
+
+
+
+  </script>
+
+</body>
+</html>

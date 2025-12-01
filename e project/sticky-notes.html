@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticky Notes & Page Markers - Reminder Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>📝 Sticky Notes & Flags</h2>
+            <p>Perfect for quick reminders, indexing, and organizing pages efficiently. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-tags"></i> Product Type</h4>
+                    <label><input type="checkbox" value="square-note"> Square Notes (76x76mm)</label>
+                    <label><input type="checkbox" value="rectangular-note"> Rectangular Notes (Pads)</label>
+                    <label><input type="checkbox" value="page-marker"> Page Flags/Markers</label>
+                    <label><input type="checkbox" value="shaped-note"> Shaped/Fun Notes</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-149"> Under ₹150</label>
+                    <label><input type="radio" name="price" value="150-349"> ₹150 - ₹349</label>
+                    <label><input type="radio" name="price" value="350-infinity"> ₹350+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-tint"></i> Primary Color</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all"></span>
+                        <span class="color-swatch yellow" title="yellow"></span>
+                        <span class="color-swatch pink" title="pink" style="background-color: #ffb6c1;"></span>
+                        <span class="color-swatch blue" title="blue"></span>
+                        <span class="color-swatch green" title="green"></span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="square-note" data-color="yellow" data-popularity="980" data-price-val="199">
+                    <div class="product-badge best-seller">Classic Size</div>
+                    <img src="https://via.placeholder.com/250x200?text=Square+Sticky+Note" alt="Standard Sticky Notes">
+                    <div class="product-info">
+                        <span class="product-brand">Post-it</span>
+                        <h4 class="product-title">Original Sticky Notes (3x3 inch, Yellow)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹199</span><span class="old-price">₹240</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="page-marker" data-color="pink" data-popularity="800" data-price-val="80">
+                    <div class="product-badge new-arrival">Transparent</div>
+                    <img src="https://via.placeholder.com/250x200?text=Page+Flags" alt="Plastic Page Flags">
+                    <div class="product-info">
+                        <span class="product-brand">Deli</span>
+                        <h4 class="product-title">Plastic Page Flags/Markers (5 Neon Colors)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹80</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="rectangular-note" data-color="green" data-popularity="900" data-price-val="250">
+                    <img src="https://via.placeholder.com/250x200?text=Memo+Pad" alt="Lined Sticky Memo Pad">
+                    <div class="product-info">
+                        <span class="product-brand">Solo</span>
+                        <h4 class="product-title">Lined Sticky Memo Pad (4x6 inch)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹250</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="shaped-note" data-color="blue" data-popularity="600" data-price-val="450">
+                    <div class="product-badge limited-stock">Fun Design</div>
+                    <img src="https://via.placeholder.com/250x200?text=Shaped+Notes" alt="Heart Shaped Sticky Notes">
+                    <div class="product-info">
+                        <span class="product-brand">Kawaii Co.</span>
+                        <h4 class="product-title">Heart Shaped Sticky Notes (Bulk Pack)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹450</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="square-note" data-color="pink" data-popularity="300" data-price-val="99">
+                    <img src="https://via.placeholder.com/250x200?text=Neon+Sticky+Note" alt="Neon Pink Sticky Notes">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Neon Pink Sticky Notes (3x3 inch, 100 Sheets)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.1)</div>
+                        <div class="price"><span class="current-price">₹99</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="page-marker" data-color="blue" data-popularity="750" data-price-val="149">
+                    <div class="product-badge sale">SALE 25% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Index+Tabs" alt="Arrow Index Tabs">
+                    <div class="product-info">
+                        <span class="product-brand">Oddy</span>
+                        <h4 class="product-title">Arrow Index Tabs (10 Assorted Colors)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹149</span><span class="old-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="rectangular-note" data-color="yellow" data-popularity="990" data-price-val="599">
+                    <img src="https://via.placeholder.com/250x200?text=Super+Sticky+Note" alt="Super Sticky Notes">
+                    <div class="product-info">
+                        <span class="product-brand">Post-it</span>
+                        <h4 class="product-title">Super Sticky Notes (5x8 inch, Lined)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹599</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="shaped-note" data-color="green" data-popularity="450" data-price-val="299">
+                    <img src="https://via.placeholder.com/250x200?text=Animal+Notes" alt="Animal Shaped Sticky Notes">
+                    <div class="product-info">
+                        <span class="product-brand">Funky Desk</span>
+                        <h4 class="product-title">Animal Shaped Sticky Notes (Set of 4)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="square-note" data-color="blue" data-popularity="750" data-price-val="320">
+                    <div class="product-badge best-seller">Bright Colors</div>
+                    <img src="https://via.placeholder.com/250x200?text=Bright+Sticky+Note" alt="Bright Blue Sticky Notes">
+                    <div class="product-info">
+                        <span class="product-brand">3M</span>
+                        <h4 class="product-title">Bright Blue Sticky Notes (3x3 inch, 5 Pads)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹320</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="page-marker" data-color="yellow" data-popularity="950" data-price-val="350">
+                    <img src="https://via.placeholder.com/250x200?text=Dispenser+Flags" alt="Flag Dispenser">
+                    <div class="product-info">
+                        <span class="product-brand">Post-it</span>
+                        <h4 class="product-title">Flag Dispenser with Index Tabs</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="rectangular-note" data-color="pink" data-popularity="200" data-price-val="170">
+                    <div class="product-badge sale">40% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Small+Sticky+Note" alt="Small Pink Sticky Notes">
+                    <div class="product-info">
+                        <span class="product-brand">Mandy</span>
+                        <h4 class="product-title">Small Plain Sticky Notes (Set of 6)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹170</span><span class="old-price">₹280</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="shaped-note" data-color="green" data-popularity="150" data-price-val="399">
+                    <img src="https://via.placeholder.com/250x200?text=Fruit+Notes" alt="Fruit Shaped Sticky Notes">
+                    <div class="product-info">
+                        <span class="product-brand">Cute Desk</span>
+                        <h4 class="product-title">Fruit Shaped Sticky Notes (Set of 8)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹399</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

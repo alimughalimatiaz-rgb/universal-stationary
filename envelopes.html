@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Envelopes - Mailing & Gifting</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>✉️ Envelopes & Mailing Supplies</h2>
+            <p>A wide range of postal envelopes, money envelopes, and decorative options for all your needs. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-mail-bulk"></i> Envelope Use</h4>
+                    <label><input type="checkbox" value="mailing"> Official/Mailing (White/Brown)</label>
+                    <label><input type="checkbox" value="money"> Money/Shagun Envelopes</label>
+                    <label><input type="checkbox" value="padded"> Padded/Bubble Mailers</label>
+                    <label><input type="checkbox" value="colored"> Colored/Decorative</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range (Per Pack)</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-149"> Under ₹150</label>
+                    <label><input type="radio" name="price" value="150-399"> ₹150 - ₹399</label>
+                    <label><input type="radio" name="price" value="400-infinity"> ₹400+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-ruler-combined"></i> Size/Type</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all">All</span>
+                        <span class="color-swatch a4" title="a4" style="background-color: #5d9cec;">A4/A5 Size</span>
+                        <span class="color-swatch small" title="small" style="background-color: #f7b731;">Small/Money Size</span>
+                        <span class="color-swatch brown" title="brown" style="background-color: #a0522d;">Brown (Kraft)</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="mailing" data-color="a4" data-popularity="980" data-price-val="199">
+                    <div class="product-badge best-seller">Bulk Pack</div>
+                    <img src="https://via.placeholder.com/250x200?text=White+Envelope+Pack" alt="White Envelope Pack">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">White Mailing Envelopes (A4, 100 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="money" data-color="small" data-popularity="800" data-price-val="99">
+                    <div class="product-badge new-arrival">Shagun Style</div>
+                    <img src="https://via.placeholder.com/250x200?text=Shagun+Envelopes" alt="Shagun Envelopes">
+                    <div class="product-info">
+                        <span class="product-brand">Celebrations</span>
+                        <h4 class="product-title">Designer Shagun Envelopes (Pack of 10)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹99</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="padded" data-color="brown" data-popularity="1000" data-price-val="499">
+                    <img src="https://via.placeholder.com/250x200?text=Bubble+Mailer" alt="Bubble Mailer">
+                    <div class="product-info">
+                        <span class="product-brand">ShipSafe</span>
+                        <h4 class="product-title">Kraft Bubble Mailers (Large, 25 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹499</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="colored" data-color="a4" data-popularity="600" data-price-val="750">
+                    <div class="product-badge limited-stock">For Invitations</div>
+                    <img src="https://via.placeholder.com/250x200?text=A4+Colored+Envelopes" alt="A4 Colored Envelopes">
+                    <div class="product-info">
+                        <span class="product-brand">Paper Dreams</span>
+                        <h4 class="product-title">A4 Pastel Colored Invitation Envelopes (50 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹750</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="mailing" data-color="brown" data-popularity="750" data-price-val="350">
+                    <img src="https://via.placeholder.com/250x200?text=Brown+Envelope" alt="Brown Envelope">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Brown Kraft Paper Office Envelopes (A5, 50 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="money" data-color="small" data-popularity="850" data-price-val="199">
+                    <div class="product-badge sale">SALE 15% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Decorative+Money" alt="Decorative Money Envelope">
+                    <div class="product-info">
+                        <span class="product-brand">Festive Finds</span>
+                        <h4 class="product-title">Decorative Wedding Money Envelopes (15 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹199</span><span class="old-price">₹235</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="padded" data-color="brown" data-popularity="990" data-price-val="699">
+                    <img src="https://via.placeholder.com/250x200?text=Large+Bubble+Mailer" alt="Large Bubble Mailer">
+                    <div class="product-info">
+                        <span class="product-brand">PackMaster</span>
+                        <h4 class="product-title">Extra Large Padded Courier Envelopes (10 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹699</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="colored" data-color="small" data-popularity="450" data-price-val="250">
+                    <img src="https://via.placeholder.com/250x200?text=Metallic+Envelopes" alt="Metallic Envelopes">
+                    <div class="product-info">
+                        <span class="product-brand">Creative Arts</span>
+                        <h4 class="product-title">Metallic Finish Small Gift Envelopes (20 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹250</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="mailing" data-color="a4" data-popularity="900" data-price-val="450">
+                    <div class="product-badge best-seller">Peel & Seal</div>
+                    <img src="https://via.placeholder.com/250x200?text=Window+Envelope" alt="Window Envelopes">
+                    <div class="product-info">
+                        <span class="product-brand">Solo</span>
+                        <h4 class="product-title">A4 Window Envelopes with Peel & Seal (100 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹450</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="padded" data-color="brown" data-popularity="950" data-price-val="299">
+                    <img src="https://via.placeholder.com/250x200?text=Small+Padded" alt="Small Padded Envelope">
+                    <div class="product-info">
+                        <span class="product-brand">PackMaster</span>
+                        <h4 class="product-title">Small Bubble Mailers for Jewelry (25 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="colored" data-color="small" data-popularity="200" data-price-val="120">
+                    <div class="product-badge sale">50% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Colored+Small+Envelopes" alt="Colored Small Envelopes">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Mini Colored Envelopes (Assorted, 50 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹120</span><span class="old-price">₹240</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="money" data-color="small" data-popularity="150" data-price-val="399">
+                    <img src="https://via.placeholder.com/250x200?text=Luxury+Money+Envelopes" alt="Luxury Money Envelopes">
+                    <div class="product-info">
+                        <span class="product-brand">The Luxury Paper</span>
+                        <h4 class="product-title">Embossed Gold Luxury Money Envelopes (20 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹399</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

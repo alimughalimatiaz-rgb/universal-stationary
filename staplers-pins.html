@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staplers & Pins - Paper Fasteners</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>📎 Staplers & Pins</h2>
+            <p>Secure your documents with reliable staplers, high-quality pins, and useful office fasteners. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-thumbtack"></i> Product Type</h4>
+                    <label><input type="checkbox" value="stapler"> Staplers (Machine)</label>
+                    <label><input type="checkbox" value="staple-pin"> Stapler Pins/Cartridges</label>
+                    <label><input type="checkbox" value="push-pin"> Push Pins/Tacks/Clips</label>
+                    <label><input type="checkbox" value="remover"> Pin Removers/Others</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-149"> Under ₹150</label>
+                    <label><input type="radio" name="price" value="150-399"> ₹150 - ₹399</label>
+                    <label><input type="radio" name="price" value="400-infinity"> ₹400+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-layer-group"></i> Capacity/Size</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all"></span>
+                        <span class="color-swatch mini" title="mini" style="background-color: #f7b731;">Mini/Small</span>
+                        <span class="color-swatch desk" title="desk" style="background-color: #387ef5;">Desk (Standard)</span>
+                        <span class="color-swatch heavy" title="heavy" style="background-color: #d9534f;">Heavy Duty</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="stapler" data-color="desk" data-popularity="980" data-price-val="299">
+                    <div class="product-badge best-seller">Desktop Model</div>
+                    <img src="https://via.placeholder.com/250x200?text=Desk+Stapler" alt="Desktop Stapler">
+                    <div class="product-info">
+                        <span class="product-brand">Kangaro</span>
+                        <h4 class="product-title">Kangaro DS-45 Standard Desk Stapler</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="staple-pin" data-color="desk" data-popularity="800" data-price-val="99">
+                    <div class="product-badge new-arrival">Bulk Pack</div>
+                    <img src="https://via.placeholder.com/250x200?text=Stapler+Pins" alt="Stapler Pins 24/6">
+                    <div class="product-info">
+                        <span class="product-brand">Max</span>
+                        <h4 class="product-title">Max Stapler Pins No. 24/6 (5000 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹99</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="push-pin" data-color="mini" data-popularity="1000" data-price-val="140">
+                    <img src="https://via.placeholder.com/250x200?text=Push+Pins" alt="Plastic Push Pins">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Assorted Color Plastic Head Push Pins (100 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹140</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="stapler" data-color="heavy" data-popularity="600" data-price-val="699">
+                    <div class="product-badge limited-stock">Heavy Duty</div>
+                    <img src="https://via.placeholder.com/250x200?text=Heavy+Duty+Stapler" alt="Heavy Duty Stapler">
+                    <div class="product-info">
+                        <span class="product-brand">Kores</span>
+                        <h4 class="product-title">Kores 100 Heavy Duty Stapler (100 Sheet Capacity)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹699</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="staple-pin" data-color="heavy" data-popularity="750" data-price-val="250">
+                    <img src="https://via.placeholder.com/250x200?text=Heavy+Pins" alt="Heavy Duty Pins">
+                    <div class="product-info">
+                        <span class="product-brand">Kangaro</span>
+                        <h4 class="product-title">Heavy Duty Stapler Pins No. 23/13 (Box)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹250</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="push-pin" data-color="desk" data-popularity="850" data-price-val="199">
+                    <div class="product-badge sale">SALE 15% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Map+Tacks" alt="Map Tacks">
+                    <div class="product-info">
+                        <span class="product-brand">Deli</span>
+                        <h4 class="product-title">Round Head Map Tacks (Multicolor, 100 Pcs)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹199</span><span class="old-price">₹235</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="remover" data-color="desk" data-popularity="990" data-price-val="170">
+                    <img src="https://via.placeholder.com/250x200?text=Staple+Remover" alt="Staple Remover">
+                    <div class="product-info">
+                        <span class="product-brand">Max</span>
+                        <h4 class="product-title">Max RZ-A Staple Remover (Metallic)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹170</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="stapler" data-color="mini" data-popularity="450" data-price-val="199">
+                    <img src="https://via.placeholder.com/250x200?text=Mini+Stapler" alt="Mini Stapler">
+                    <div class="product-info">
+                        <span class="product-brand">Kores</span>
+                        <h4 class="product-title">Mini Pocket Stapler No. 10 (Assorted)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="staple-pin" data-color="mini" data-popularity="900" data-price-val="120">
+                    <div class="product-badge best-seller">Mini Pins</div>
+                    <img src="https://via.placeholder.com/250x200?text=Mini+Staples" alt="Mini Staples No. 10">
+                    <div class="product-info">
+                        <span class="product-brand">Deli</span>
+                        <h4 class="product-title">Deli Mini Staple Pins No. 10 (10 Boxes)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹120</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="push-pin" data-color="desk" data-popularity="950" data-price-val="350">
+                    <img src="https://via.placeholder.com/250x200?text=Thumb+Tacks" alt="Thumb Tacks">
+                    <div class="product-info">
+                        <span class="product-brand">Amazon Basics</span>
+                        <h4 class="product-title">Brass Plated Thumb Tacks (Large Pack)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="stapler" data-color="desk" data-popularity="200" data-price-val="499">
+                    <div class="product-badge sale">30% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Long+Arm+Stapler" alt="Long Arm Stapler">
+                    <div class="product-info">
+                        <span class="product-brand">Deli</span>
+                        <h4 class="product-title">Long Arm Stapler for Center Binding</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹499</span><span class="old-price">₹710</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="remover" data-color="desk" data-popularity="150" data-price-val="220">
+                    <img src="https://via.placeholder.com/250x200?text=Tack+Lifter" alt="Tack Lifter">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Heavy Duty Upholstery Tack Lifter Tool</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹220</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

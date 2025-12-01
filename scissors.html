@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scissors - Cutting Tools</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>✂️ Scissors</h2>
+            <p>High-quality cutting tools for office, home, and craft projects, offering precision and comfort. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-cut"></i> Usage Type</h4>
+                    <label><input type="checkbox" value="office"> General Office/Home</label>
+                    <label><input type="checkbox" value="craft"> Craft/Fabric Scissors</label>
+                    <label><input type="checkbox" value="safety"> Safety/Kid's Scissors</label>
+                    <label><input type="checkbox" value="utility"> Utility/Heavy Duty</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-149"> Under ₹150</label>
+                    <label><input type="radio" name="price" value="150-349"> ₹150 - ₹349</label>
+                    <label><input type="radio" name="price" value="350-infinity"> ₹350+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-flask"></i> Blade Material</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all"></span>
+                        <span class="color-swatch stainless" title="stainless" style="background-color: #A9A9A9;">Stainless Steel</span>
+                        <span class="color-swatch titanium" title="titanium" style="background-color: #555;">Titanium Coated</span>
+                        <span class="color-swatch plastic" title="plastic" style="background-color: #5d9cec;">Plastic/Safety</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="office" data-color="stainless" data-popularity="980" data-price-val="120">
+                    <div class="product-badge best-seller">Comfort Grip</div>
+                    <img src="https://via.placeholder.com/250x200?text=Office+Scissors" alt="Office Scissors">
+                    <div class="product-info">
+                        <span class="product-brand">Fiskars</span>
+                        <h4 class="product-title">Softgrip Office Scissors (8-inch)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹120</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="safety" data-color="plastic" data-popularity="800" data-price-val="75">
+                    <div class="product-badge new-arrival">Kid-Friendly</div>
+                    <img src="https://via.placeholder.com/250x200?text=Kid+Scissors" alt="Safety Scissors for Kids">
+                    <div class="product-info">
+                        <span class="product-brand">Doms</span>
+                        <h4 class="product-title">Plastic Blade Safety Scissors (Set of 2)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹75</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="craft" data-color="stainless" data-popularity="1000" data-price-val="399">
+                    <img src="https://via.placeholder.com/250x200?text=Pinking+Shears" alt="Pinking Shears">
+                    <div class="product-info">
+                        <span class="product-brand">Singer</span>
+                        <h4 class="product-title">Stainless Steel Pinking Shears (Zig-Zag)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹399</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="utility" data-color="titanium" data-popularity="600" data-price-val="550">
+                    <div class="product-badge limited-stock">Ultra Sharp</div>
+                    <img src="https://via.placeholder.com/250x200?text=Titanium+Shears" alt="Titanium Utility Shears">
+                    <div class="product-info">
+                        <span class="product-brand">Westcott</span>
+                        <h4 class="product-title">Titanium Bonded Utility Shears (10-inch)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹550</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="office" data-color="stainless" data-popularity="750" data-price-val="199">
+                    <img src="https://via.placeholder.com/250x200?text=Scissor+Set" alt="Scissor Set">
+                    <div class="product-info">
+                        <span class="product-brand">Amazon Basics</span>
+                        <h4 class="product-title">Stainless Steel Scissor Set (3-Pack)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="safety" data-color="plastic" data-popularity="850" data-price-val="149">
+                    <div class="product-badge sale">SALE 25% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Blunt+Scissors" alt="Blunt Tip Scissors">
+                    <div class="product-info">
+                        <span class="product-brand">Maped</span>
+                        <h4 class="product-title">Blunt Tip Safety Scissors (13cm)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹149</span><span class="old-price">₹200</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="craft" data-color="titanium" data-popularity="990" data-price-val="499">
+                    <img src="https://via.placeholder.com/250x200?text=Embroidery+Scissors" alt="Embroidery Scissors">
+                    <div class="product-info">
+                        <span class="product-brand">Gingher</span>
+                        <h4 class="product-title">Precision Embroidery Scissors (Small)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹499</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="utility" data-color="stainless" data-popularity="450" data-price-val="299">
+                    <img src="https://via.placeholder.com/250x200?text=Kitchen+Shears" alt="Kitchen Shears">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Heavy Duty Multipurpose Kitchen Shears</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹299</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="office" data-color="titanium" data-popularity="900" data-price-val="350">
+                    <div class="product-badge best-seller">Non-Stick</div>
+                    <img src="https://via.placeholder.com/250x200?text=Non+Stick+Scissors" alt="Non-Stick Scissors">
+                    <div class="product-info">
+                        <span class="product-brand">Scotch</span>
+                        <h4 class="product-title">Scotch Titanium Non-Stick Scissors (7-inch)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="craft" data-color="stainless" data-popularity="950" data-price-val="170">
+                    <img src="https://via.placeholder.com/250x200?text=Craft+Scissors" alt="Craft Scissors Set">
+                    <div class="product-info">
+                        <span class="product-brand">Generic</span>
+                        <h4 class="product-title">Small Precision Craft Scissors (Set of 3)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹170</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="safety" data-color="stainless" data-popularity="200" data-price-val="250">
+                    <div class="product-badge sale">20% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Round+Scissors" alt="Round Tip Scissors">
+                    <div class="product-info">
+                        <span class="product-brand">Westcott</span>
+                        <h4 class="product-title">Stainless Steel Round Tip Safety Scissors</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹250</span><span class="old-price">₹310</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="utility" data-color="stainless" data-popularity="150" data-price-val="420">
+                    <img src="https://via.placeholder.com/250x200?text=Heavy+Shears" alt="Heavy Duty Shears">
+                    <div class="product-info">
+                        <span class="product-brand">Stanley</span>
+                        <h4 class="product-title">Heavy Duty Multipurpose Cutting Shears</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹420</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

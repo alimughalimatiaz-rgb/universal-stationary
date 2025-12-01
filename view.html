@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>View & Edit Submissions - Universal Stationary</title>
+
+  <!-- Fonts + jQuery -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <style>
+    body {
+      background: #f7f9fc;
+      font-family: "Poppins", sans-serif;
+      color: #333;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 950px;
+      margin: auto;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      padding: 30px;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    h2 {
+      text-align: center;
+      color: #1976d2;
+      margin-bottom: 25px;
+      font-size: 26px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      font-size: 15px;
+    }
+
+    th {
+      background: #1976d2;
+      color: #fff;
+    }
+
+    tr:nth-child(even) {
+      background: #f2f2f2;
+    }
+
+    .btn {
+      background: #2196f3;
+      color: #fff;
+      border: none;
+      padding: 7px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0d47a1;
+    }
+
+    .btn-danger {
+      background: #e53935;
+    }
+
+    .btn-danger:hover {
+      background: #b71c1c;
+    }
+
+    .btns {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    a {
+      background: #1976d2;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      background: #0d47a1;
+    }
+
+    input.edit-field {
+      width: 95%;
+      padding: 6px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .no-data {
+      text-align: center;
+      color: #888;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>📋 View & Edit Submissions</h2>
+
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Message</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="btns">
+      <a href="contact.html">← Back to Contact</a>
+      <button class="btn btn-danger" id="clearData">🗑️ Clear All</button>
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      const tableBody = $("#dataTable tbody");
+      let contacts = JSON.parse(localStorage.getItem("contacts")) || [];
+
+      // Function to render table
+      function renderTable(){
+        tableBody.empty();
+        if(contacts.length === 0){
+          tableBody.append('<tr><td colspan="5" class="no-data">No submissions found</td></tr>');
+          return;
+        }
+
+        contacts.forEach((item, index) => {
+          tableBody.append(`
+            <tr data-index="${index}">
+              <td>${index+1}</td>
+              <td><input class="edit-field" type="text" value="${item.name}" readonly></td>
+              <td><input class="edit-field" type="email" value="${item.email}" readonly></td>
+              <td><input class="edit-field" type="text" value="${item.message}" readonly></td>
+              <td>
+                <button class="btn edit-btn">✏️ Edit</button>
+                <button class="btn save-btn" style="display:none;">💾 Save</button>
+                <button class="btn btn-danger delete-btn">🗑️ Delete</button>
+              </td>
+            </tr>
+          `);
+        });
+      }
+
+      renderTable();
+
+      // Edit button click
+      $(document).on("click", ".edit-btn", function(){
+        const row = $(this).closest("tr");
+        row.find(".edit-field").removeAttr("readonly").css("border","1px solid #2196f3");
+        row.find(".edit-btn").hide();
+        row.find(".save-btn").show();
+      });
+
+      // Save button click
+      $(document).on("click", ".save-btn", function(){
+        const row = $(this).closest("tr");
+        const index = row.data("index");
+        const updated = {
+          name: row.find("td:eq(1) input").val(),
+          email: row.find("td:eq(2) input").val(),
+          message: row.find("td:eq(3) input").val()
+        };
+        contacts[index] = updated;
+        localStorage.setItem("contacts", JSON.stringify(contacts));
+        row.find(".edit-field").attr("readonly", true).css("border","1px solid #ccc");
+        row.find(".save-btn").hide();
+        row.find(".edit-btn").show();
+        alert("✅ Entry updated successfully!");
+      });
+
+      // Delete button click
+      $(document).on("click", ".delete-btn", function(){
+        const index = $(this).closest("tr").data("index");
+        if(confirm("Are you sure you want to delete this entry?")){
+          contacts.splice(index, 1);
+          localStorage.setItem("contacts", JSON.stringify(contacts));
+          renderTable();
+        }
+      });
+
+      // Clear All
+      $("#clearData").click(function(){
+        if(confirm("Are you sure you want to delete all submissions?")){
+          localStorage.removeItem("contacts");
+          contacts = [];
+          renderTable();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notebooks & Stationery - Premium Collection</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>📚 Notebooks & Stationery</h2>
+            <p>Organize your thoughts with premium journals, diaries, and essential stationery. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-book-open"></i> Product Type</h4>
+                    <label><input type="checkbox" value="notebook"> Notebooks</label>
+                    <label><input type="checkbox" value="diary"> Diaries/Planners</label>
+                    <label><input type="checkbox" value="journal"> Journals</label>
+                    <label><input type="checkbox" value="accessories"> Accessories</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-199"> Under ₹200</label>
+                    <label><input type="radio" name="price" value="200-499"> ₹200 - ₹499</label>
+                    <label><input type="radio" name="price" value="500-infinity"> ₹500+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-palette"></i> Cover Color</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all"></span>
+                        <span class="color-swatch black" title="black"></span>
+                        <span class="color-swatch blue" title="blue"></span>
+                        <span class="color-swatch red" title="red"></span>
+                        <span class="color-swatch green" title="green"></span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="notebook" data-color="blue" data-popularity="950" data-price-val="299">
+                    <div class="product-badge best-seller">Best Seller</div>
+                    <img src="https://via.placeholder.com/250x200?text=Notebook+1" alt="A5 Classic Ruled Notebook">
+                    <div class="product-info">
+                        <span class="product-brand">Classmate</span>
+                        <h4 class="product-title">A5 Classic Ruled Notebook</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹299</span><span class="old-price">₹350</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="diary" data-color="black" data-popularity="800" data-price-val="750">
+                    <div class="product-badge new-arrival">New</div>
+                    <img src="https://via.placeholder.com/250x200?text=Diary+2" alt="Executive Leather Planner">
+                    <div class="product-info">
+                        <span class="product-brand">Muji</span>
+                        <h4 class="product-title">Executive Leather Planner</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹750</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="notebook" data-color="red" data-popularity="1000" data-price-val="120">
+                    <img src="https://via.placeholder.com/250x200?text=Notebook+3" alt="Spiral Bound School Notebook">
+                    <div class="product-info">
+                        <span class="product-brand">Navneet</span>
+                        <h4 class="product-title">Spiral Bound School Notebook</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹120</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="journal" data-color="green" data-popularity="600" data-price-val="1200">
+                    <div class="product-badge limited-stock">Limited Stock</div>
+                    <img src="https://via.placeholder.com/250x200?text=Journal+4" alt="Dot Grid Bullet Journal">
+                    <div class="product-info">
+                        <span class="product-brand">Leuchtturm1917</span>
+                        <h4 class="product-title">A5 Dot Grid Bullet Journal</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹1200</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="accessories" data-color="all" data-popularity="300" data-price-val="45">
+                    <img src="https://via.placeholder.com/250x200?text=Eraser+Set" alt="High Quality Eraser Set">
+                    <div class="product-info">
+                        <span class="product-brand">Apsara</span>
+                        <h4 class="product-title">High Quality Eraser Set</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.1)</div>
+                        <div class="price"><span class="current-price">₹45</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="notebook" data-color="green" data-popularity="750" data-price-val="180">
+                    <div class="product-badge sale">SALE 20% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Note+Set" alt="A4 Practical Notebook Set">
+                    <div class="product-info">
+                        <span class="product-brand">ITC Paperkraft</span>
+                        <h4 class="product-title">A4 Practical Notebook Set</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹180</span><span class="old-price">₹225</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="diary" data-color="black" data-popularity="980" data-price-val="2500">
+                    <img src="https://via.placeholder.com/250x200?text=Agenda+7" alt="Moleskine Large Classic Agenda">
+                    <div class="product-info">
+                        <span class="product-brand">Moleskine</span>
+                        <h4 class="product-title">Large Classic Agenda 2026</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹2500</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="accessories" data-color="all" data-popularity="450" data-price-val="99">
+                    <img src="https://via.placeholder.com/250x200?text=Tape+8" alt="Washi Tape Set">
+                    <div class="product-info">
+                        <span class="product-brand">Doms</span>
+                        <h4 class="product-title">Decorative Washi Tape Set</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹99</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="notebook" data-color="blue" data-popularity="900" data-price-val="400">
+                    <div class="product-badge best-seller">New Colors</div>
+                    <img src="https://via.placeholder.com/250x200?text=Notebook+9" alt="Hard Cover Grid Notebook">
+                    <div class="product-info">
+                        <span class="product-brand">Amazon Basics</span>
+                        <h4 class="product-title">Hard Cover Grid Notebook</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹400</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="journal" data-color="red" data-popularity="990" data-price-val="1500">
+                    <img src="https://via.placeholder.com/250x200?text=Journal+10" alt="Travel Writing Journal">
+                    <div class="product-info">
+                        <span class="product-brand">Rhodia</span>
+                        <h4 class="product-title">Leather Bound Travel Journal</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹1500</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="notebook" data-color="black" data-popularity="200" data-price-val="80">
+                    <div class="product-badge sale">50% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Note+11" alt="Small Memo Pad">
+                    <div class="product-info">
+                        <span class="product-brand">Mandy</span>
+                        <h4 class="product-title">Small Plain Memo Pad (Pack 3)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹80</span><span class="old-price">₹160</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="accessories" data-color="all" data-popularity="150" data-price-val="199">
+                    <img src="https://via.placeholder.com/250x200?text=Sharpener+12" alt="Premium Sharpener">
+                    <div class="product-info">
+                        <span class="product-brand">Faber-Castell</span>
+                        <h4 class="product-title">Premium Metal Sharpener</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="/pens.css" class="active">1</a>
+                <a href="/notebooks.html">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desk Accessories - Organization & Tools</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="pens.css"> 
+</head>
+<body>
+    <header class="category-header">
+        <div class="header-content">
+            <h2>🖥️ Desk Accessories</h2>
+            <p>Enhance your workspace with stylish organizers, comfortable tools, and essential office gadgets. | Total 12 Products</p>
+        </div>
+    </header>
+
+    <div class="gallery-container">
+        
+        <aside class="sidebar-filter">
+            <h3 class="filter-title">
+                <i class="fas fa-filter"></i> Filters 
+            </h3>
+            
+            <form id="filter-form">
+                <div class="filter-group">
+                    <h4><i class="fas fa-cogs"></i> Product Type</h4>
+                    <label><input type="checkbox" value="organizer"> Desk Organizers/Holders</label>
+                    <label><input type="checkbox" value="tools"> Tools (Stapler, Punch, etc.)</label>
+                    <label><input type="checkbox" value="comfort"> Comfort/Ergonomics</label>
+                    <label><input type="checkbox" value="miscellaneous"> Miscellaneous Gadgets</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-rupee-sign"></i> Price Range</h4>
+                    <label><input type="radio" name="price" value="all" checked> All</label>
+                    <label><input type="radio" name="price" value="0-499"> Under ₹500</label>
+                    <label><input type="radio" name="price" value="500-1499"> ₹500 - ₹1499</label>
+                    <label><input type="radio" name="price" value="1500-infinity"> ₹1500+</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4><i class="fas fa-paint-brush"></i> Primary Color/Material</h4>
+                    <div class="color-options">
+                        <span class="color-swatch all active" title="all"></span>
+                        <span class="color-swatch black" title="black"></span>
+                        <span class="color-swatch blue" title="blue"></span>
+                        <span class="color-swatch red" title="red"></span>
+                        <span class="color-swatch wood" title="wood" style="background-color: #a0522d;"></span>
+                    </div>
+                </div>
+
+                <button type="submit" class="apply-filter-btn">Search (12 Results)</button>
+            </form>
+        </aside>
+
+        <main class="product-gallery">
+            
+            <div class="gallery-controls">
+                <div class="sort-options">
+                    <label for="sort"><i class="fas fa-sort-amount-down-alt"></i> Sort By:</label>
+                    <select id="sort">
+                        <option value="popular">⭐ Popularity</option>
+                        <option value="low-price">💰 Price: Low to High</option>
+                        <option value="high-price">💸 Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                
+                <div class="product-card" data-type="organizer" data-color="wood" data-popularity="980" data-price-val="999">
+                    <div class="product-badge best-seller">Premium Wood</div>
+                    <img src="https://via.placeholder.com/250x200?text=Wooden+Organizer" alt="Bamboo Desk Organizer">
+                    <div class="product-info">
+                        <span class="product-brand">Bamboo Home</span>
+                        <h4 class="product-title">Multi-Tier Bamboo Desk Organizer</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)</div>
+                        <div class="price"><span class="current-price">₹999</span><span class="old-price">₹1200</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="tools" data-color="blue" data-popularity="800" data-price-val="250">
+                    <div class="product-badge new-arrival">Heavy Duty</div>
+                    <img src="https://via.placeholder.com/250x200?text=Stapler+Set" alt="Heavy Duty Stapler">
+                    <div class="product-info">
+                        <span class="product-brand">Kangaro</span>
+                        <h4 class="product-title">HD-10 Heavy Duty Stapler & Pin Set</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.0)</div>
+                        <div class="price"><span class="current-price">₹250</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="comfort" data-color="black" data-popularity="700" data-price-val="2500">
+                    <img src="https://via.placeholder.com/250x200?text=Monitor+Stand" alt="Monitor Stand Riser">
+                    <div class="product-info">
+                        <span class="product-brand">R-Go Tools</span>
+                        <h4 class="product-title">Ergonomic Monitor Stand Riser (Adjustable)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹2500</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-type="miscellaneous" data-color="red" data-popularity="650" data-price-val="399">
+                    <div class="product-badge limited-stock">Modern Design</div>
+                    <img src="https://via.placeholder.com/250x200?text=Desk+Fan" alt="Mini Desk Fan">
+                    <div class="product-info">
+                        <span class="product-brand">Xiaomi</span>
+                        <h4 class="product-title">Portable USB Mini Desk Fan</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.2)</div>
+                        <div class="price"><span class="current-price">₹399</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="organizer" data-color="black" data-popularity="300" data-price-val="199">
+                    <img src="https://via.placeholder.com/250x200?text=Mesh+Organizer" alt="Mesh Pen Holder">
+                    <div class="product-info">
+                        <span class="product-brand">Oddy</span>
+                        <h4 class="product-title">Mesh Metal Pen and Pencil Holder</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.1)</div>
+                        <div class="price"><span class="current-price">₹199</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="tools" data-color="black" data-popularity="850" data-price-val="350">
+                    <div class="product-badge sale">SALE 10% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Paper+Punch" alt="Two Hole Paper Punch">
+                    <div class="product-info">
+                        <span class="product-brand">Kangaro</span>
+                        <h4 class="product-title">DP-280 Two Hole Paper Punch</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.7)</div>
+                        <div class="price"><span class="current-price">₹350</span><span class="old-price">₹390</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="comfort" data-color="blue" data-popularity="990" data-price-val="850">
+                    <img src="https://via.placeholder.com/250x200?text=Mouse+Pad" alt="Wrist Rest Mouse Pad">
+                    <div class="product-info">
+                        <span class="product-brand">Razer</span>
+                        <h4 class="product-title">Ergonomic Wrist Rest Mouse Pad</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹850</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="miscellaneous" data-color="red" data-popularity="450" data-price-val="599">
+                    <img src="https://via.placeholder.com/250x200?text=Cable+Organizer" alt="Cable Management Kit">
+                    <div class="product-info">
+                        <span class="product-brand">Amazon Basics</span>
+                        <h4 class="product-title">Cable Management Sleeves & Ties Kit</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i> (4.1)</div>
+                        <div class="price"><span class="current-price">₹599</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="organizer" data-color="blue" data-popularity="750" data-price-val="450">
+                    <div class="product-badge best-seller">Stackable</div>
+                    <img src="https://via.placeholder.com/250x200?text=Letter+Tray" alt="Stackable Letter Tray">
+                    <div class="product-info">
+                        <span class="product-brand">Solo</span>
+                        <h4 class="product-title">Stackable Plastic Letter Tray (Set of 2)</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)</div>
+                        <div class="price"><span class="current-price">₹450</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="tools" data-color="wood" data-popularity="950" data-price-val="699">
+                    <img src="https://via.placeholder.com/250x200?text=Tape+Dispenser" alt="Wooden Tape Dispenser">
+                    <div class="product-info">
+                        <span class="product-brand">Muji Style</span>
+                        <h4 class="product-title">Minimalist Wooden Tape Dispenser</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> (5.0)</div>
+                        <div class="price"><span class="current-price">₹699</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="comfort" data-color="black" data-popularity="200" data-price-val="1400">
+                    <div class="product-badge sale">25% OFF</div>
+                    <img src="https://via.placeholder.com/250x200?text=Foot+Rest" alt="Ergonomic Foot Rest">
+                    <div class="product-info">
+                        <span class="product-brand">Fellowes</span>
+                        <h4 class="product-title">Adjustable Ergonomic Foot Rest</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i> (3.0)</div>
+                        <div class="price"><span class="current-price">₹1400</span><span class="old-price">₹1870</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-type="miscellaneous" data-color="black" data-popularity="150" data-price-val="750">
+                    <img src="https://via.placeholder.com/250x200?text=Desk+Lamp" alt="LED Desk Lamp">
+                    <div class="product-info">
+                        <span class="product-brand">Wipro</span>
+                        <h4 class="product-title">Flexible Arm LED Desk Lamp</h4>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i> (3.9)</div>
+                        <div class="price"><span class="current-price">₹750</span></div>
+                        <button class="add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="pagination">
+                <a href="/index(1).html"><i class="fas fa-chevron-left"></i> Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
